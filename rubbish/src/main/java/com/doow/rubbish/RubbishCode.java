@@ -25,10 +25,10 @@ import java.util.Set;
  */
 public class RubbishCode {
     // ===== 可配置参数 =====
-    static String packageBase = "com.kefawogjergjskafkakfeaf.minefortune";
+    static String packageBase = "com.hcgj.chating.npapp";
 
-    static int packageCount = 30;
-    static int classCountPerPackage = 30; // 每个包下生成的总类数量（含各种组件混合）
+    static int packageCount = 20;
+    static int classCountPerPackage = 20; // 每个包下生成的总类数量（含各种组件混合）
 
     // ===== 命名素材 =====
     static char[] lowerChars = "abcdefghijklmnopqrstuvwxyz".toCharArray();
@@ -47,7 +47,7 @@ public class RubbishCode {
     // ===== 组件类型 =====
     static String[] componentTypes = {"ACT","ACT","ACT","ACT","FRAG","SVC","RECV","PROV"}; // Activity占多数,Fragment/Service/BroadcastReceiver/ContentProvider各占一定比例
     static String[] activityBases = {"android.app.Activity","android.app.Activity","android.app.Activity","androidx.appcompat.app.AppCompatActivity","androidx.fragment.app.FragmentActivity"};
-    static String[] fragmentBases = {"android.app.Fragment","androidx.fragment.app.Fragment","androidx.fragment.app.Fragment"};
+    static String[] fragmentBases = {"androidx.fragment.app.Fragment","androidx.fragment.app.Fragment","androidx.fragment.app.Fragment"};
 
     // ===== 布局类型 =====
     static String[] layoutTypes = {"LinearLayout","LinearLayout","RelativeLayout","RelativeLayout","FrameLayout","FrameLayout","androidx.constraintlayout.widget.ConstraintLayout","GridLayout","TableLayout"};
@@ -59,9 +59,9 @@ public class RubbishCode {
             "DatePicker","TimePicker","RatingBar","Switch","TableLayout","FrameLayout","LinearLayout",
             "RelativeLayout","ViewFlipper","ImageButton","AutoCompleteTextView","MultiAutoCompleteTextView",
             "CheckedTextView","Chronometer","DigitalClock","AnalogClock","TextSwitcher","ImageSwitcher",
-            "ViewSwitcher","ExpandableListView","HorizontalScrollView","WebView","SearchView",
-            "VideoView","SurfaceView","NumberPicker","CalendarView","StackView","AdapterViewFlipper",
-            "SlidingDrawer","Space","TextureView","ViewStub","ZoomButton","ZoomControls"};
+            "ViewSwitcher","ExpandableListView","HorizontalScrollView","SearchView",
+            "VideoView","NumberPicker","CalendarView","StackView","AdapterViewFlipper",
+            "Space","ZoomButton","ZoomControls"};
 
     // ===== 颜色素材 =====
     static String[] colorNames = {"red","blue","green","yellow","purple","orange","teal","cyan","pink","indigo",
@@ -199,7 +199,7 @@ public class RubbishCode {
         switch (style) {
             case 0: return randomName(4, 12, false, false);
             case 1: return randomName(2, 6, false, false) + random.nextInt(100);
-            default: return "var" + random.nextInt(1000);
+            default: return randomName(4, 10, false, true); // 纯字母+数字混合，避免 varNNN 命名空间过小导致冲突
         }
     }
 
@@ -207,7 +207,8 @@ public class RubbishCode {
         StringBuilder sb = new StringBuilder();
         int length = random.nextInt(maxLen - minLen + 1) + minLen;
         for (int i = 0; i < length; i++) {
-            if (allowDigits && random.nextInt(10) < 3) {
+            // 首字符不能是数字（Java标识符规则）
+            if (allowDigits && i > 0 && random.nextInt(10) < 3) {
                 sb.append(digits[random.nextInt(digits.length)]);
             } else {
                 char c = lowerChars[random.nextInt(lowerChars.length)];
@@ -246,11 +247,11 @@ public class RubbishCode {
     static String randomComment() {
         int style = random.nextInt(8);
         switch (style) {
-            case 0: return "// TODO: " + randomName(5,15,true,false) + " " + randomName(3,10,false,false);
-            case 1: return "// FIXME: check " + randomName(4,12,false,false);
-            case 2: return "// " + randomName(8,30,true,true);
-            case 3: return "/* " + randomName(10,40,true,true) + " */";
-            case 4: return "/** @" + randomName(3,8,false,false) + " " + randomName(5,15,true,false) + " */";
+            case 0: return "// TODO: " + randomName(5,15,true,false) + " " + randomName(3,10,false,false) + "\n";
+            case 1: return "// FIXME: check " + randomName(4,12,false,false) + "\n";
+            case 2: return "// " + randomName(8,30,true,true) + "\n";
+            case 3: return "/* " + randomName(10,40,true,true) + " */\n";
+            case 4: return "/** @" + randomName(3,8,false,false) + " " + randomName(5,15,true,false) + " */\n";
             case 5: return ""; // 无注释
             case 6: return ""; // 无注释
             default: return ""; // 大部分无注释，更自然
@@ -381,16 +382,20 @@ public class RubbishCode {
         allImports.add("java.lang.RuntimeException");
 
         // 组件相关基类
-        if (includeR) allImports.add(packageBase + ".R");
+        // ACT/FRAG 始终需要 R（getString/Toast 等引用 R.string.xxx）
+        if (includeR || "ACT".equals(componentType) || "FRAG".equals(componentType)) {
+            allImports.add(packageBase + ".R");
+        }
 
         switch (componentType) {
             case "ACT":
                 allImports.add("android.app.Activity");
                 allImports.add("androidx.appcompat.app.AppCompatActivity");
                 allImports.add("androidx.fragment.app.FragmentActivity");
+                // 程序化布局始终使用 LinearLayout，必须导入
+                allImports.add("android.widget.LinearLayout");
                 break;
             case "FRAG":
-                allImports.add("android.app.Fragment");
                 allImports.add("androidx.fragment.app.Fragment");
                 break;
             case "SVC":
@@ -408,21 +413,22 @@ public class RubbishCode {
                 break;
         }
 
-        // 随机Widget导入
-        int widgetCount = random.nextInt(3) + 1;
-        for (int i = 0; i < widgetCount; i++) {
-            String w = views[random.nextInt(views.length)];
-            allImports.add("android.widget." + w);
+        // 随机Widget导入 — ACT 需要程序化布局，导入所有 widget 避免缺失
+        int widgetCount;
+        if ("ACT".equals(componentType)) {
+            for (String w : views) allImports.add("android.widget." + w);
+        } else {
+            widgetCount = random.nextInt(3) + 1;
+            for (int i = 0; i < widgetCount; i++) {
+                String w = views[random.nextInt(views.length)];
+                allImports.add("android.widget." + w);
+            }
         }
 
-        // 去重并随机打乱顺序
+        // 去重并随机打乱顺序（差异性来自顺序而非子集）
         Set<String> unique = new LinkedHashSet<>(allImports);
-        List<String> shuffled = new ArrayList<>(unique);
-        Collections.shuffle(shuffled, random);
-
-        // 随机取子集（50%~100%）
-        int keepCount = shuffled.size() * (50 + random.nextInt(51)) / 100;
-        List<String> selected = shuffled.subList(0, Math.max(5, keepCount));
+        List<String> selected = new ArrayList<>(unique);
+        Collections.shuffle(selected, random);
 
         StringBuilder sb = new StringBuilder();
         for (String imp : selected) {
@@ -487,17 +493,19 @@ public class RubbishCode {
 
         sb.append(indent).append("    >\n");
 
-        int childCount = random.nextInt(15) + 3;
+        int childCount = random.nextInt(3) + 2; // 2~4 widgets/level，避免 data binding 构造函数参数超限 (Java 方法描述符 ≤255)
+        String prevWidgetId = null;
         for (int i = 0; i < childCount; i++) {
             String id = "id_" + generateClassName(0).toLowerCase() + "_" + i;
-            result.viewIds.add(id);
 
             if (depth > 0 && random.nextInt(4) == 0) {
-                // 嵌套布局
+                // 嵌套布局 — 不写入本层 @+id/，避免 viewIds 中出现"幽灵ID"
                 String nestedType = layoutTypes[random.nextInt(Math.min(layoutTypes.length, 4))];
                 String nestedOrient = layoutOrientation[random.nextInt(layoutOrientation.length)];
                 sb.append(generateLayoutXml(nestedType, nestedOrient, depth - 1, bgDrawable, result));
             } else {
+                // 只有实际写入 XML 的 widget 才记录ID
+                result.viewIds.add(id);
                 String widget = views[random.nextInt(views.length)];
                 sb.append(childIndent).append("<").append(widget).append("\n");
                 sb.append(childIndent).append("    android:id=\"@+id/").append(id).append("\"\n");
@@ -520,15 +528,16 @@ public class RubbishCode {
 
                 // ConstraintLayout 约束
                 if (layoutType.contains("ConstraintLayout") && random.nextBoolean()) {
-                    if (i == 0) {
+                    if (prevWidgetId == null) {
                         sb.append(childIndent).append("    app:layout_constraintTop_toTopOf=\"parent\"\n");
                         sb.append(childIndent).append("    app:layout_constraintStart_toStartOf=\"parent\"\n");
                     } else {
-                        sb.append(childIndent).append("    app:layout_constraintTop_toBottomOf=\"@+id/").append(result.viewIds.get(result.viewIds.size() - 2)).append("\"\n");
+                        sb.append(childIndent).append("    app:layout_constraintTop_toBottomOf=\"@+id/").append(prevWidgetId).append("\"\n");
                     }
                 }
 
                 sb.append(childIndent).append("    />\n");
+                prevWidgetId = id;
             }
         }
 
@@ -562,7 +571,7 @@ public class RubbishCode {
         StringBuilder code = new StringBuilder();
         code.append("package ").append(packageBase).append(".").append(subpkg).append(";\n\n");
         code.append(generateImports("ACT", subpkg, useXml));
-        code.append(randomComment()).append("\n");
+        code.append(randomComment());
 
         code.append("public class ").append(className).append(" extends ").append(shortClassName(baseClass)).append(" {\n");
 
@@ -620,7 +629,8 @@ public class RubbishCode {
                 code.append("        ").append(vName).append(".setOnClickListener(new View.OnClickListener() {\n");
                 code.append("            @Override\n");
                 code.append("            public void onClick(View v) {\n");
-                generateRandomOperations(code, "                ", className, fields, "ACT");
+                // OnClickListener 内部 this 不是 Activity，改用 NONE 避免 Context 依赖操作
+                generateRandomOperations(code, "                ", className, fields, "NONE");
                 code.append("            }\n");
                 code.append("        });\n");
             }
@@ -692,16 +702,18 @@ public class RubbishCode {
         } else {
             code.append("        ").append(generateProgrammaticLayout(className)).append("\n");
         }
-        code.append("        ").append(generateMethodName()).append("();\n");
+        String t2EntryMethod = generateMethodName();
+        code.append("        ").append(t2EntryMethod).append("();\n");
         code.append("    }\n");
 
-        generateMethodChain(code, className, fields, generateMethodName(), random.nextInt(3) + 1);
+        generateMethodChain(code, className, fields, t2EntryMethod, random.nextInt(3) + 1);
 
-        // 内部Handler类
-        code.append("    static class ").append(handlerName).append("Handler extends Handler {\n");
+        // 内部Handler类 — 非static以访问外部Activity的members
+        code.append("    class ").append(handlerName).append("Handler extends Handler {\n");
         code.append("        @Override\n");
         code.append("        public void handleMessage(android.os.Message ").append(generateVarName()).append(") {\n");
-        generateRandomOperations(code, "            ", className, fields, "ACT");
+        // Handler 内部 this 不是 Activity，改用 NONE 避免 Context 依赖操作
+        generateRandomOperations(code, "            ", className, fields, "NONE");
         code.append("        }\n");
         code.append("    }\n");
     }
@@ -772,13 +784,13 @@ public class RubbishCode {
     }
 
     static String generateProgrammaticLayout(String className) {
-        String rootLayout = layoutTypes[random.nextInt(Math.min(5, layoutTypes.length))];
-        if (rootLayout.contains("ConstraintLayout")) rootLayout = "LinearLayout";
+        // 程序化布局统一使用 LinearLayout（避免 RelativeLayout/FrameLayout 不支持 setOrientation）
+        String rootLayout = "LinearLayout";
         String rootName = generateVarName();
         StringBuilder sb = new StringBuilder();
         sb.append(rootLayout).append(" ").append(rootName).append(" = new ").append(rootLayout).append("(").append(className).append(".this);\n");
         sb.append("        setContentView(").append(rootName).append(");\n");
-        sb.append("        ").append(rootName).append(".setOrientation(").append(rootLayout).append(".VERTICAL);\n");
+        sb.append("        ").append(rootName).append(".setOrientation(LinearLayout.").append(layoutOrientation[random.nextInt(layoutOrientation.length)].toUpperCase()).append(");\n");
 
         int childCnt = random.nextInt(8) + 2;
         for (int i = 0; i < childCnt; i++) {
@@ -805,9 +817,9 @@ public class RubbishCode {
             boolean hasContext = "ACT".equals(compType) || "SVC".equals(compType);
 
             switch (opType) {
-                case 0: generateDBOperation(code, indent); break;
-                case 1: generateFileOperation(code, indent); break;
-                case 2: generateThreadOperation(code, indent, isActivity); break;
+                case 0: if (hasContext) generateDBOperation(code, indent); else generateFieldAssignment(code, indent, fields); break;
+                case 1: if (hasContext) generateFileOperation(code, indent); else generateUtilOperation(code, indent); break;
+                case 2: if (hasContext) generateThreadOperation(code, indent, isActivity); else generateUtilOperation(code, indent); break;
                 case 3: generateUtilOperation(code, indent); break;
                 case 4: generateNetworkOperation(code, indent); break;
                 case 5: if (hasContext) generateAnimationOperation(code, indent); else generateUtilOperation(code, indent); break;
@@ -831,9 +843,9 @@ public class RubbishCode {
             int op = random.nextInt(5);
             switch (op) {
                 case 0: inline.append("System.out.println(\"").append(generateBigValue().substring(0, 15)).append("\"); "); break;
-                case 1: inline.append("new Date().getTime(); "); break;
-                case 2: inline.append("Math.random(); "); break;
-                case 3: inline.append("String.valueOf(").append(random.nextInt(1000)).append("); "); break;
+                case 1: inline.append("long ").append(generateVarName()).append(" = new Date().getTime(); "); break;
+                case 2: inline.append("double ").append(generateVarName()).append(" = Math.random(); "); break;
+                case 3: inline.append("String ").append(generateVarName()).append(" = String.valueOf(").append(random.nextInt(1000)).append("); "); break;
                 case 4: if (!fields.isEmpty()) {
                     inline.append(fields.get(random.nextInt(fields.size()))).append(" = \"\"; ");
                 } break;
@@ -1016,11 +1028,11 @@ public class RubbishCode {
                 break;
             }
             case 2: {
-                String i = generateVarName(); String dbl = generateVarName();
+                String i = generateVarName(); String dbl = generateVarName(); String rd = generateVarName();
                 code.append(indent).append("int ").append(i).append(" = ").append(random.nextInt(10000)).append(";\n");
                 code.append(indent).append("double ").append(dbl).append(" = Math.sqrt(").append(i).append(");\n");
-                code.append(indent).append("Math.round(").append(dbl).append(" * 100.0) / 100.0;\n");
-                code.append(indent).append("String.valueOf(").append(i).append(");\n");
+                code.append(indent).append("double ").append(rd).append(" = Math.round(").append(dbl).append(" * 100.0) / 100.0;\n");
+                code.append(indent).append("String ").append(generateVarName()).append(" = String.valueOf(").append(i).append(");\n");
                 break;
             }
             case 3: {
@@ -1040,7 +1052,7 @@ public class RubbishCode {
                         .append("\", ").append(random.nextInt(1000)).append(");\n");
                 code.append(indent).append(map).append(".put(\"").append(generateBigValue().substring(0, 6))
                         .append("\", \"").append(generateBigValue().substring(0, 8)).append("\");\n");
-                code.append(indent).append(map).append(".size();\n");
+                code.append(indent).append("int ").append(generateVarName()).append(" = ").append(map).append(".size();\n");
                 break;
             }
         }
@@ -1126,7 +1138,7 @@ public class RubbishCode {
         String clz = generateVarName(); String fls = generateVarName(); String f = generateVarName(); String ex = generateVarName();
         code.append(indent).append("try {\n");
         code.append(indent).append("    Class<?> ").append(clz).append(" = Class.forName(\"")
-                .append(generateClassName(1)).append("\");\n");
+                .append(packageBase).append(".").append(generatePackageName()).append(".").append(generateClassName(1)).append("\");\n");
         code.append(indent).append("    Field[] ").append(fls).append(" = ").append(clz).append(".getDeclaredFields();\n");
         code.append(indent).append("    for (Field ").append(f).append(" : ").append(fls).append(") {\n");
         code.append(indent).append("        ").append(f).append(".setAccessible(true);\n");
@@ -1213,11 +1225,11 @@ public class RubbishCode {
         String notifId = generateVarName(); String chVar = generateVarName(); String nfVar = generateVarName();
         code.append(indent).append("NotificationManager ").append(notifId).append(" = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);\n");
         code.append(indent).append("if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {\n");
-        code.append(indent).append("    NotificationChannel ").append(chVar).append(" = new NotificationChannel(").append(chId)
-                .append(", \"").append(generateBigValue().substring(0, 10)).append("\", NotificationManager.IMPORTANCE_LOW);\n");
+        code.append(indent).append("    NotificationChannel ").append(chVar).append(" = new NotificationChannel(\"").append(chId)
+                .append("\", \"").append(generateBigValue().substring(0, 10)).append("\", NotificationManager.IMPORTANCE_LOW);\n");
         code.append(indent).append("    ").append(notifId).append(".createNotificationChannel(").append(chVar).append(");\n");
         code.append(indent).append("}\n");
-        code.append(indent).append("Notification ").append(nfVar).append(" = new Notification.Builder(this, ").append(chId).append(")\n");
+        code.append(indent).append("Notification ").append(nfVar).append(" = new Notification.Builder(this, \"").append(chId).append("\")\n");
         code.append(indent).append("    .setContentTitle(\"").append(generateBigValue().substring(0, 15)).append("\")\n");
         code.append(indent).append("    .setContentText(\"").append(generateBigValue().substring(0, 20)).append("\")\n");
         code.append(indent).append("    .setSmallIcon(android.R.drawable.ic_dialog_info)\n");
@@ -1263,18 +1275,12 @@ public class RubbishCode {
     static void generateFieldAssignment(StringBuilder code, String indent, List<String> fields) {
         if (fields.isEmpty()) return;
         String f = fields.get(random.nextInt(fields.size()));
-        int a = random.nextInt(4);
-        switch (a) {
-            case 0: code.append(indent).append(f).append(" = \"").append(generateBigValue().substring(0, 15)).append("\";\n"); break;
-            case 1: code.append(indent).append(f).append(" = ").append(random.nextInt(10000)).append(";\n"); break;
-            case 2: code.append(indent).append(f).append(" = ").append(random.nextBoolean()).append(";\n"); break;
-            case 3: code.append(indent).append(f).append(" = new HashMap<>();\n"); break;
-        }
+        // 所有字段类型为 String，仅赋 String 值
+        code.append(indent).append(f).append(" = \"").append(generateBigValue().substring(0, 15)).append("\";\n");
     }
 
     static String randomFieldType() {
-        String[] types = {"String","String","String","int","int","long","double","boolean","float","Object","List<String>","Map<String,String>"};
-        return types[random.nextInt(types.length)];
+        return "String";   // 统一 String 类型，避免 int/boolean/double 等字段被赋 String 值导致类型不匹配
     }
 
     static String randomDefaultValue(String type) {
@@ -1316,11 +1322,13 @@ public class RubbishCode {
                     code.append("        ").append(vn).append(" = ").append(vn).append(".to")
                             .append(random.nextBoolean() ? "UpperCase()" : "LowerCase()").append(";\n");
                     break;
-                case 1:
-                    code.append("        int ").append(vn).append(" = ").append(random.nextInt(10000)).append(";\n");
-                    code.append("        double ").append(generateVarName()).append(" = Math.sqrt(").append(vn).append(");\n");
-                    code.append("        Math.pow(").append(vn).append(", 2);\n");
-                    break;
+                case 1: {
+                String pwVar = generateVarName();
+                code.append("        int ").append(vn).append(" = ").append(random.nextInt(10000)).append(";\n");
+                code.append("        double ").append(generateVarName()).append(" = Math.sqrt(").append(vn).append(");\n");
+                code.append("        double ").append(pwVar).append(" = Math.pow(").append(vn).append(", 2);\n");
+                break;
+            }
                 case 2:
                     code.append("        long ").append(vn).append(" = System.currentTimeMillis();\n");
                     code.append("        Date ").append(generateVarName()).append(" = new Date(").append(vn).append(");\n");
@@ -1373,10 +1381,14 @@ public class RubbishCode {
 
     static void generateFragment(String pkgPath, String className, String subpkg) throws IOException {
         String baseClass = fragmentBases[random.nextInt(fragmentBases.length)];
+        // 生成与Fragment匹配的layout文件
+        String fragLayoutName = "lyt_" + className.toLowerCase() + "_" + random.nextInt(1000);
+        generateLayout(fragLayoutName, subpkg);
+
         StringBuilder code = new StringBuilder();
         code.append("package ").append(packageBase).append(".").append(subpkg).append(";\n\n");
-        code.append(generateImports("FRAG", subpkg, false));
-        code.append(randomComment()).append("\n");
+        code.append(generateImports("FRAG", subpkg, true));
+        code.append(randomComment());
 
         code.append("public class ").append(className).append(" extends ").append(shortClassName(baseClass)).append(" {\n");
 
@@ -1400,12 +1412,13 @@ public class RubbishCode {
                 .append(", ViewGroup ").append(fragContainer).append(", Bundle ").append(fragSavedState).append(") {\n");
         String fragView = generateVarName();
         code.append("        View ").append(fragView).append(" = ").append(fragInflater)
-                .append(".inflate(R.layout.").append(generateClassName(1).toLowerCase()).append(", ").append(fragContainer).append(", false);\n");
-        code.append("        ").append(generateMethodName()).append("();\n");
+                .append(".inflate(R.layout.").append(fragLayoutName).append(", ").append(fragContainer).append(", false);\n");
+        String fragEntryMethod = generateMethodName();
+        code.append("        ").append(fragEntryMethod).append("();\n");
         code.append("        return ").append(fragView).append(";\n");
         code.append("    }\n");
 
-        generateMethodChain(code, className, fields, generateMethodName(), random.nextInt(4) + 1);
+        generateMethodChain(code, className, fields, fragEntryMethod, random.nextInt(4) + 1);
         code.append("}\n");
 
         File javaFile = new File(pkgPath + "/" + className + ".java");
@@ -1418,7 +1431,7 @@ public class RubbishCode {
         StringBuilder code = new StringBuilder();
         code.append("package ").append(packageBase).append(".").append(subpkg).append(";\n\n");
         code.append(generateImports("SVC", subpkg, false));
-        code.append(randomComment()).append("\n");
+        code.append(randomComment());
 
         code.append("public class ").append(className).append(" extends Service {\n");
 
@@ -1432,7 +1445,8 @@ public class RubbishCode {
 
         code.append("    @Override\n");
         code.append("    public IBinder onBind(Intent ").append(generateVarName()).append(") {\n");
-        code.append("        ").append(generateMethodName()).append("();\n");
+        String svcEntryMethod = generateMethodName();
+        code.append("        ").append(svcEntryMethod).append("();\n");
         code.append("        return null;\n");
         code.append("    }\n\n");
 
@@ -1443,7 +1457,7 @@ public class RubbishCode {
         code.append("        return START_STICKY;\n");
         code.append("    }\n");
 
-        generateMethodChain(code, className, fields, generateMethodName(), random.nextInt(3) + 1);
+        generateMethodChain(code, className, fields, svcEntryMethod, random.nextInt(3) + 1);
         code.append("}\n");
 
         File javaFile = new File(pkgPath + "/" + className + ".java");
@@ -1457,7 +1471,7 @@ public class RubbishCode {
         StringBuilder code = new StringBuilder();
         code.append("package ").append(packageBase).append(".").append(subpkg).append(";\n\n");
         code.append(generateImports("RECV", subpkg, false));
-        code.append(randomComment()).append("\n");
+        code.append(randomComment());
 
         code.append("public class ").append(className).append(" extends BroadcastReceiver {\n");
 
@@ -1490,7 +1504,7 @@ public class RubbishCode {
         StringBuilder code = new StringBuilder();
         code.append("package ").append(packageBase).append(".").append(subpkg).append(";\n\n");
         code.append(generateImports("PROV", subpkg, false));
-        code.append(randomComment()).append("\n");
+        code.append(randomComment());
 
         String authority = packageBase + "." + subpkg + "." + className.toLowerCase();
         code.append("public class ").append(className).append(" extends ContentProvider {\n");
@@ -1505,7 +1519,8 @@ public class RubbishCode {
 
         code.append("    @Override\n");
         code.append("    public boolean onCreate() {\n");
-        code.append("        ").append(generateMethodName()).append("();\n");
+        String provEntryMethod = generateMethodName();
+        code.append("        ").append(provEntryMethod).append("();\n");
         code.append("        return true;\n");
         code.append("    }\n\n");
 
@@ -1535,7 +1550,7 @@ public class RubbishCode {
         code.append("    public int update(Uri ").append(generateVarName()).append(", ContentValues ").append(generateVarName())
                 .append(", String ").append(generateVarName()).append(", String[] ").append(generateVarName()).append(") { return 0; }\n");
 
-        generateMethodChain(code, className, fields, generateMethodName(), random.nextInt(3) + 1);
+        generateMethodChain(code, className, fields, provEntryMethod, random.nextInt(3) + 1);
         code.append("}\n");
 
         File javaFile = new File(pkgPath + "/" + className + ".java");
@@ -1596,9 +1611,25 @@ public class RubbishCode {
             sb.append("    <style name=\"").append(name).append("Style\" parent=\"").append(parent).append("\">\n");
             int itemCount = random.nextInt(5) + 2;
             for (int j = 0; j < itemCount; j++) {
+                // 属性 → 值类型映射：每种属性使用正确的值格式
                 String[] attrs = {"android:textColor", "android:textSize", "android:background", "android:padding", "android:layout_margin"};
                 String attr = attrs[random.nextInt(attrs.length)];
-                String val = attr.contains("Color") ? generateColorHex() : (attr.contains("Size") ? random.nextInt(20) + 10 + "sp" : random.nextInt(32) + "dp");
+                String val;
+                if (attr.equals("android:textColor")) {
+                    val = generateColorHex();
+                } else if (attr.equals("android:textSize")) {
+                    val = (random.nextInt(20) + 10) + "sp";
+                } else if (attr.equals("android:background")) {
+                    // background 必须是颜色值 或 @drawable/@color 引用，不能是 dp
+                    if (generatedColorNames.isEmpty()) {
+                        val = generateColorHex();
+                    } else {
+                        val = random.nextInt(2) == 0 ? generateColorHex() : ("@color/" + generatedColorNames.toArray(new String[0])[random.nextInt(generatedColorNames.size())]);
+                    }
+                } else {
+                    // padding, layout_margin 用 dp
+                    val = (random.nextInt(32) + 1) + "dp";
+                }
                 sb.append("        <item name=\"").append(attr).append("\">").append(val).append("</item>\n");
             }
             sb.append("    </style>\n");

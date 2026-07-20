@@ -1,0 +1,1015 @@
+Executing tasks: [:app:assembleDebug] in project E:\worksPro\AndroidPro\NithtPair\NightPair
+
+AGPBI: {"kind":"warning","text":"The specified Android SDK Build Tools version (32.0.0) is ignored, as it is below the minimum supported version (34.0.0) for Android Gradle Plugin 8.6.0.\nAndroid SDK Build Tools 34.0.0 will be used.\nTo suppress this warning, remove \"buildToolsVersion '32.0.0'\" from your build.gradle file, as each version of the Android Gradle Plugin now has a default version of the build tools.","sources":[{}]}
+> Task :libsUtils:preBuild UP-TO-DATE
+> Task :libsTask:preBuild UP-TO-DATE
+> Task :libsBase:preBuild UP-TO-DATE
+> Task :libsVideorecard:preBuild UP-TO-DATE
+> Task :libsIdentification:preBuild UP-TO-DATE
+> Task :mod_main:preBuild UP-TO-DATE
+> Task :libsIdentification:preDebugBuild UP-TO-DATE
+> Task :libsTask:preDebugBuild UP-TO-DATE
+> Task :libsUtils:preDebugBuild UP-TO-DATE
+> Task :libsVideorecard:preDebugBuild UP-TO-DATE
+> Task :libsBase:preDebugBuild UP-TO-DATE
+> Task :mod_main:preDebugBuild UP-TO-DATE
+> Task :libsIdentification:generateDebugResValues
+> Task :libsTask:generateDebugResValues
+> Task :libsVideorecard:generateDebugResValues
+> Task :mod_main:generateDebugResValues
+> Task :libsUtils:generateDebugResValues
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateDebugResValues
+> Task :libsIdentification:generateDebugResources
+> Task :mod_main:generateDebugResources
+> Task :libsUtils:generateDebugResources
+> Task :libsTask:generateDebugResources
+> Task :libsVideorecard:generateDebugResources
+> Task :libsUtils:packageDebugResources
+> Task :libsTask:packageDebugResources
+> Task :libsVideorecard:packageDebugResources
+> Task :libsTask:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :libsUtils:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :libsTask:parseDebugLocalResources
+> Task :libsUtils:parseDebugLocalResources
+> Task :libsTask:dataBindingTriggerDebug
+> Task :libsUtils:javaPreCompileDebug
+> Task :libsUtils:writeDebugAarMetadata
+> Task :libsUtils:extractDeepLinksDebug
+> Task :libsUtils:generateDebugRFile
+> Task :libsUtils:processDebugManifest
+> Task :app:generateDebugResources
+> Task :libsUtils:compileDebugLibraryResources
+> Task :libsTask:generateDebugBuildConfig
+> Task :libsVideorecard:parseDebugLocalResources
+> Task :app:injectCrashlyticsMappingFileIdDebug
+> Task :libsUtils:mergeDebugShaders
+> Task :libsUtils:compileDebugShaders NO-SOURCE
+> Task :libsUtils:generateDebugAssets UP-TO-DATE
+> Task :app:injectCrashlyticsVersionControlInfoDebug
+> Task :libsTask:generateDebugRFile
+> Task :libsUtils:packageDebugAssets
+> Task :app:processDebugGoogleServices
+> Task :libsTask:writeDebugAarMetadata
+> Task :libsUtils:configureCMakeDebug[arm64-v8a]
+> Task :libsTask:extractDeepLinksDebug
+> Task :libsTask:javaPreCompileDebug
+> Task :libsTask:compileDebugLibraryResources
+
+> Task :libsTask:processDebugManifest
+package="com.hcgj.chating.stater" found in source AndroidManifest.xml: E:\worksPro\AndroidPro\NithtPair\NightPair\libsTask\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.hcgj.chating.stater" from the source AndroidManifest.xml: E:\worksPro\AndroidPro\NithtPair\NightPair\libsTask\src\main\AndroidManifest.xml.
+
+> Task :libsTask:mergeDebugShaders
+> Task :libsTask:compileDebugShaders NO-SOURCE
+> Task :libsTask:generateDebugAssets UP-TO-DATE
+> Task :libsTask:packageDebugAssets
+> Task :libsTask:mergeDebugJniLibFolders
+> Task :libsTask:mergeDebugNativeLibs NO-SOURCE
+> Task :libsTask:copyDebugJniLibsProjectOnly
+> Task :libsIdentification:packageDebugResources
+> Task :libsIdentification:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :libsIdentification:dataBindingTriggerDebug
+> Task :libsIdentification:parseDebugLocalResources
+> Task :libsIdentification:generateDebugBuildConfig
+> Task :libsIdentification:generateDebugRFile
+> Task :libsIdentification:javaPreCompileDebug
+> Task :libsIdentification:writeDebugAarMetadata
+> Task :libsIdentification:extractDeepLinksDebug
+
+> Task :libsIdentification:processDebugManifest
+package="com.hcgj.chating.face" found in source AndroidManifest.xml: E:\worksPro\AndroidPro\NithtPair\NightPair\libsIdentification\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.hcgj.chating.face" from the source AndroidManifest.xml: E:\worksPro\AndroidPro\NithtPair\NightPair\libsIdentification\src\main\AndroidManifest.xml.
+
+> Task :libsIdentification:mergeDebugShaders
+> Task :libsIdentification:compileDebugShaders NO-SOURCE
+> Task :libsIdentification:generateDebugAssets UP-TO-DATE
+> Task :libsIdentification:packageDebugAssets
+> Task :libsIdentification:mergeDebugJniLibFolders
+> Task :libsIdentification:mergeDebugNativeLibs NO-SOURCE
+> Task :libsIdentification:compileDebugLibraryResources
+> Task :libsIdentification:copyDebugJniLibsProjectOnly
+> Task :libsUtils:buildCMakeDebug[arm64-v8a]
+> Task :libsUtils:configureCMakeDebug[armeabi-v7a]
+> Task :libsUtils:compileDebugKotlin
+> Task :libsUtils:buildCMakeDebug[armeabi-v7a]
+> Task :libsUtils:compileDebugJavaWithJavac NO-SOURCE
+> Task :libsUtils:bundleLibCompileToJarDebug
+> Task :libsUtils:bundleLibRuntimeToJarDebug
+> Task :libsUtils:processDebugJavaRes
+> Task :libsUtils:mergeDebugJniLibFolders
+> Task :libsUtils:bundleLibRuntimeToDirDebug
+> Task :libsUtils:mergeDebugNativeLibs
+> Task :libsUtils:copyDebugJniLibsProjectOnly
+> Task :app:packageDebugResources
+> Task :app:dataBindingTriggerDebug
+> Task :app:generateDebugBuildConfig
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :app:parseDebugLocalResources
+> Task :mod_main:packageDebugResources
+> Task :mod_main:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :mod_main:dataBindingTriggerDebug
+> Task :mod_main:generateDebugBuildConfig
+> Task :mod_main:writeDebugAarMetadata
+> Task :mod_main:extractDeepLinksDebug
+
+> Task :mod_main:processDebugManifest
+package="com.hcgj.chating.main" found in source AndroidManifest.xml: E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.hcgj.chating.main" from the source AndroidManifest.xml: E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\src\main\AndroidManifest.xml.
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\src\main\AndroidManifest.xml:18:5-76 Warning:
+	Element uses-permission#android.permission.READ_MEDIA_IMAGES at AndroidManifest.xml:18:5-76 duplicated with element declared at AndroidManifest.xml:8:5-76
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\src\main\AndroidManifest.xml:20:5-75 Warning:
+	Element uses-permission#android.permission.READ_MEDIA_AUDIO at AndroidManifest.xml:20:5-75 duplicated with element declared at AndroidManifest.xml:9:5-75
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\src\main\AndroidManifest.xml:15:5-17:31 Warning:
+	uses-permission#android.permission.READ_PHONE_STATE was tagged at AndroidManifest.xml:15 to remove other declarations but no other declaration present
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\src\main\AndroidManifest.xml:24:5-27:49 Warning:
+	uses-permission#android.permission.READ_EXTERNAL_STORAGE@android:maxSdkVersion was tagged at AndroidManifest.xml:24 to replace other declarations but no other declaration present
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\src\main\AndroidManifest.xml:28:5-31:49 Warning:
+	uses-permission#android.permission.WRITE_EXTERNAL_STORAGE@android:maxSdkVersion was tagged at AndroidManifest.xml:28 to replace other declarations but no other declaration present
+
+> Task :mod_main:javaPreCompileDebug
+> Task :mod_main:mergeDebugShaders
+> Task :mod_main:compileDebugShaders NO-SOURCE
+> Task :mod_main:generateDebugAssets UP-TO-DATE
+> Task :mod_main:parseDebugLocalResources
+> Task :mod_main:packageDebugAssets
+> Task :mod_main:mergeDebugJniLibFolders
+> Task :mod_main:mergeDebugNativeLibs NO-SOURCE
+> Task :mod_main:copyDebugJniLibsProjectOnly
+> Task :mod_main:generateDebugRFile
+> Task :libsVideorecard:dataBindingMergeDependencyArtifactsDebug
+> Task :libsVideorecard:generateDebugRFile
+> Task :mod_main:compileDebugLibraryResources
+> Task :libsVideorecard:dataBindingGenBaseClassesDebug
+> Task :libsVideorecard:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :libsVideorecard:generateDebugBuildConfig
+> Task :libsVideorecard:writeDebugAarMetadata
+> Task :libsVideorecard:extractDeepLinksDebug
+> Task :libsVideorecard:javaPreCompileDebug
+> Task :libsVideorecard:compileDebugLibraryResources
+> Task :libsVideorecard:processDebugManifest
+> Task :libsVideorecard:mergeDebugShaders
+> Task :libsVideorecard:compileDebugShaders NO-SOURCE
+> Task :libsVideorecard:generateDebugAssets UP-TO-DATE
+> Task :libsVideorecard:packageDebugAssets
+> Task :libsVideorecard:mergeDebugJniLibFolders
+> Task :libsVideorecard:mergeDebugNativeLibs NO-SOURCE
+> Task :libsVideorecard:copyDebugJniLibsProjectOnly
+> Task :app:l8DexDesugarLibDebug
+
+> Task :libsVideorecard:kaptGenerateStubsDebugKotlin
+w: Support for language version 2.0+ in kapt is in Alpha and must be enabled explicitly. Falling back to 1.9.
+
+> Task :libsVideorecard:kaptDebugKotlin
+注: ARouter::Compiler The user has configuration the module name, it was [libsVideorecard]
+注: ARouter::Compiler >>> AutowiredProcessor init. <<<
+注: ARouter::Compiler The user has configuration the module name, it was [libsVideorecard]
+注: ARouter::Compiler >>> InterceptorProcessor init. <<<
+注: ARouter::Compiler The user has configuration the module name, it was [libsVideorecard]
+注: ARouter::Compiler >>> RouteProcessor init. <<<
+警告: 以下选项未被任何处理程序识别: '[AROUTER_MODULE_NAME, kapt.kotlin.generated]'
+
+> Task :libsVideorecard:compileDebugKotlin
+
+> Task :libsVideorecard:compileDebugJavaWithJavac
+注: E:\worksPro\AndroidPro\NithtPair\NightPair\libsVideorecard\src\main\java\com\hcgj\chating\aiya\AYCameraEffectHandler.java使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+
+> Task :libsVideorecard:bundleLibCompileToJarDebug
+> Task :libsVideorecard:bundleLibRuntimeToJarDebug
+> Task :libsVideorecard:processDebugJavaRes
+> Task :libsVideorecard:bundleLibRuntimeToDirDebug
+> Task :app:mergeDebugJniLibFolders
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:checkDebugDuplicateClasses
+> Task :app:desugarDebugFileDependencies
+> Task :libsBase:generateDebugResValues
+> Task :libsBase:dataBindingMergeDependencyArtifactsDebug
+> Task :libsBase:generateDebugResources
+> Task :libsBase:packageDebugResources
+> Task :libsBase:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :libsBase:dataBindingTriggerDebug
+> Task :libsBase:generateDebugBuildConfig
+> Task :libsBase:javaPreCompileDebug
+> Task :libsBase:writeDebugAarMetadata
+> Task :libsBase:extractDeepLinksDebug
+
+> Task :libsBase:processDebugManifest
+package="com.hcgj.chating.common" found in source AndroidManifest.xml: E:\worksPro\AndroidPro\NithtPair\NightPair\libsBase\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.hcgj.chating.common" from the source AndroidManifest.xml: E:\worksPro\AndroidPro\NithtPair\NightPair\libsBase\src\main\AndroidManifest.xml.
+
+> Task :libsBase:mergeDebugShaders
+> Task :libsBase:compileDebugShaders NO-SOURCE
+> Task :libsBase:generateDebugAssets UP-TO-DATE
+> Task :libsBase:packageDebugAssets
+> Task :libsBase:parseDebugLocalResources
+> Task :libsBase:mergeDebugJniLibFolders
+> Task :libsBase:compileDebugLibraryResources
+> Task :libsBase:dataBindingGenBaseClassesDebug
+> Task :libsBase:mergeDebugNativeLibs NO-SOURCE
+> Task :libsBase:copyDebugJniLibsProjectOnly
+> Task :libsBase:generateDebugRFile
+> Task :app:mergeExtDexDebug
+
+> Task :app:mergeDebugResources
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-hi\values-hi.xml:677:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_called_time_format. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-hi\values-hi.xml:697:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_permission_title. Did you mean to add the formatted="false" attribute?
+E:\WorkFiles\asGradle\caches\8.11.1\transforms\1bd1b94c6e331b5cd0e5123ce622ed2c\transformed\jetified-tuicallengine-2.7.0.1150\res\values-zh\values-zh.xml:3:4: Multiple substitutions specified in non-positional format of string resource string/tuicallengine_package_not_purchase. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values\values.xml:970:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_called_time_format. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values\values.xml:990:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_permission_title. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-bn\values-bn.xml:677:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_called_time_format. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-bn\values-bn.xml:697:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_permission_title. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-bn\values-bn.xml:1399:4: Multiple substitutions specified in non-positional format of string resource string/np_you_ll_get_15_for_chatting_and_15_for_gift_giving. Did you mean to add the formatted="false" attribute?
+E:\WorkFiles\asGradle\caches\8.11.1\transforms\1bd1b94c6e331b5cd0e5123ce622ed2c\transformed\jetified-tuicallengine-2.7.0.1150\res\values\values.xml:3:4: Multiple substitutions specified in non-positional format of string resource string/tuicallengine_package_not_purchase. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-vi\values-vi.xml:677:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_called_time_format. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-vi\values-vi.xml:697:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_permission_title. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-fr\values-fr.xml:677:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_called_time_format. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-fr\values-fr.xml:697:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_permission_title. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-it\values-it.xml:677:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_called_time_format. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-it\values-it.xml:697:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_permission_title. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-it\values-it.xml:1405:4: Multiple substitutions specified in non-positional format of string resource string/np_you_ll_get_15_for_chatting_and_15_for_gift_giving. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-en\values-en.xml:677:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_called_time_format. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-en\values-en.xml:697:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_permission_title. Did you mean to add the formatted="false" attribute?
+E:\WorkFiles\asGradle\caches\8.11.1\transforms\1bd1b94c6e331b5cd0e5123ce622ed2c\transformed\jetified-tuicallengine-2.7.0.1150\res\values-en\values-en.xml:3:4: Multiple substitutions specified in non-positional format of string resource string/tuicallengine_package_not_purchase. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-zh-rTW\values-zh-rTW.xml:677:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_called_time_format. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-zh-rTW\values-zh-rTW.xml:697:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_permission_title. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-zh-rTW\values-zh-rTW.xml:1406:4: Multiple substitutions specified in non-positional format of string resource string/np_you_ll_get_15_for_chatting_and_15_for_gift_giving. Did you mean to add the formatted="false" attribute?
+
+> Task :app:mapDebugSourceSetPaths
+> Task :app:checkDebugAarMetadata
+
+> Task :app:processDebugMainManifest
+package="com.hcgj.chating.npapp" found in source AndroidManifest.xml: E:\worksPro\AndroidPro\NithtPair\NightPair\app\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.hcgj.chating.npapp" from the source AndroidManifest.xml: E:\worksPro\AndroidPro\NithtPair\NightPair\app\src\main\AndroidManifest.xml.
+[:mod_main] E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:20:5-76 Warning:
+	Element uses-permission#android.permission.READ_MEDIA_IMAGES at [:mod_main] AndroidManifest.xml:20:5-76 duplicated with element declared at [:mod_main] AndroidManifest.xml:10:5-76
+[:mod_main] E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:22:5-75 Warning:
+	Element uses-permission#android.permission.READ_MEDIA_AUDIO at [:mod_main] AndroidManifest.xml:22:5-75 duplicated with element declared at [:mod_main] AndroidManifest.xml:11:5-75
+E:\worksPro\AndroidPro\NithtPair\NightPair\app\src\main\AndroidManifest.xml:22:5-24:40 Warning:
+	uses-permission#android.permission.WRITE_EXTERNAL_STORAGE@android:maxSdkVersion was tagged at AndroidManifest.xml:22 to replace other declarations but no other declaration present
+E:\worksPro\AndroidPro\NithtPair\NightPair\app\src\main\AndroidManifest.xml:33:5-35:38 Warning:
+	uses-permission#android.permission.READ_EXTERNAL_STORAGE@android:maxSdkVersion was tagged at AndroidManifest.xml:33 to replace other declarations but no other declaration present
+E:\worksPro\AndroidPro\NithtPair\NightPair\app\src\main\AndroidManifest.xml:41:5-43:31 Warning:
+	uses-permission#android.permission.MANAGE_EXTERNAL_STORAGE was tagged at AndroidManifest.xml:41 to remove other declarations but no other declaration present
+E:\worksPro\AndroidPro\NithtPair\NightPair\app\src\main\AndroidManifest.xml Warning:
+	provider#com.ai.face.base.utils.FaceFileProviderUtils@android:authorities was tagged at AndroidManifest.xml:0 to replace other declarations but no other declaration present
+E:\worksPro\AndroidPro\NithtPair\NightPair\app\src\main\AndroidManifest.xml Warning:
+	meta-data#android.support.FILE_PROVIDER_PATHS@android:resource was tagged at AndroidManifest.xml:0 to replace other declarations but no other declaration present
+
+> Task :app:processDebugManifest
+> Task :app:mergeDebugAssets
+> Task :app:processDebugManifestForPackage
+
+> Task :app:mergeDebugResources
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-es\values-es.xml:677:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_called_time_format. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-es\values-es.xml:697:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_permission_title. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-ru\values-ru.xml:677:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_called_time_format. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-ru\values-ru.xml:697:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_permission_title. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-de\values-de.xml:677:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_called_time_format. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-de\values-de.xml:697:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_permission_title. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-tr\values-tr.xml:677:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_called_time_format. Did you mean to add the formatted="false" attribute?
+E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\intermediates\packaged_res\debug\packageDebugResources\values-tr\values-tr.xml:697:4: Multiple substitutions specified in non-positional format of string resource string/np_tuicalling_permission_title. Did you mean to add the formatted="false" attribute?
+
+> Task :app:compressDebugAssets
+> Task :app:mergeDebugNativeLibs
+
+> Task :libsBase:kaptGenerateStubsDebugKotlin
+w: Support for language version 2.0+ in kapt is in Alpha and must be enabled explicitly. Falling back to 1.9.
+
+> Task :app:stripDebugDebugSymbols
+
+> Task :libsBase:kaptDebugKotlin
+注: ARouter::Compiler The user has configuration the module name, it was [libsBase]
+注: ARouter::Compiler >>> AutowiredProcessor init. <<<
+注: ARouter::Compiler The user has configuration the module name, it was [libsBase]
+注: ARouter::Compiler >>> InterceptorProcessor init. <<<
+注: ARouter::Compiler The user has configuration the module name, it was [libsBase]
+注: ARouter::Compiler >>> RouteProcessor init. <<<
+注: [1] Wrote GeneratedAppGlideModule with: [com.bumptech.glide.integration.webp.WebpGlideLibraryModule, com.bumptech.glide.integration.okhttp3.OkHttpLibraryGlideModule, com.bumptech.glide.integration.avif.AvifGlideModule]
+警告: 以下选项未被任何处理程序识别: '[kapt.kotlin.generated, AROUTER_MODULE_NAME]'
+warn: removing resource com.hcgj.chating.npapp:string/np_txt_perks_card_rule_info without required default value.
+warn: removing resource com.hcgj.chating.npapp:string/np_txt_recharge_gift without required default value.
+
+
+> Task :app:processDebugResources
+
+> Task :libsBase:compileDebugKotlin
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/adapter/BaseRecyclerViewAdapter.kt:85:28 Unchecked cast of 'com.hcgj.chating.common.adapter.BaseBindViewHolder<*>' to 'com.hcgj.chating.common.adapter.BaseBindViewHolder<B>'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/adapter/BaseRecyclerViewAdapter.kt:103:39 'val adapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/adapter/BaseRecyclerViewAdapter.kt:113:39 'val adapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/adapter/DialogMenuAdapter.kt:32:45 'val adapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:329:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:352:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:382:35 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:393:35 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:416:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:428:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:436:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:444:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:452:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:460:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:468:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:476:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:487:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:498:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:509:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:517:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:529:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:537:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:544:56 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:549:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:556:56 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:561:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialog.kt:569:25 Unchecked cast of 'com.hcgj.chating.common.base.BaseDialog.Builder<B>' to 'B'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialogFragment.kt:46:13 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialogFragment.kt:58:13 Condition is always 'false'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseDialogFragment.kt:140:21 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseFragment.kt:61:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseFragment.kt:62:15 'fun setUserVisibleHint(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseFragment.kt:71:13 'var userVisibleHint: Boolean' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseFragment.kt:78:13 'var userVisibleHint: Boolean' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseViewHolder.kt:33:21 Unchecked cast of 'android.view.View!' to 'T?'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/base/BaseViewHolder.kt:139:40 'static field ALL: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/GlideEngine.kt:83:25 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/GlideEngine.kt:89:25 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/GsonExt.kt:74:12 'constructor(): JsonParser' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/GsonExt.kt:74:25 'fun parse(p0: String!): JsonElement!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/GsonExt.kt:80:16 'constructor(): JsonParser' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/GsonExt.kt:80:29 'fun parse(p0: String!): JsonElement!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/GsonExt.kt:145:26 'constructor(): JsonParser' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/GsonExt.kt:145:39 'fun parse(p0: String!): JsonElement!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/ResourcesExt.kt:93:42 'field scaledDensity: Float' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/ResourcesExt.kt:97:42 'field scaledDensity: Float' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/StringUtils.kt:42:56 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'kotlin.Any?'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/StringUtils.kt:54:25 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'kotlin.Any?'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/StringUtils.kt:408:9 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/ext/ViewExt.kt:32:14 Unchecked cast of 'android.view.View!' to 'T'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/GlideApp.kt:15:8 'class SimpleTarget<Z : Any!> : BaseTarget<Z!>' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/GlideApp.kt:159:28 'class SimpleTarget<Z : Any!> : BaseTarget<Z!>' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:4:8 'class RSRuntimeException : RuntimeException' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:6:8 'class RenderScript : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:7:8 'class Allocation : BaseObj' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:8:8 'class ScriptIntrinsicBlur : ScriptIntrinsic' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:9:8 'class RenderScript : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:11:8 'class Element : BaseObj' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:16:13 'class RSRuntimeException : RuntimeException' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:18:17 'class RenderScript : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:19:20 'class Allocation : BaseObj' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:20:21 'class Allocation : BaseObj' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:21:19 'class ScriptIntrinsicBlur : ScriptIntrinsic' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:23:18 'class RenderScript : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:23:31 'static fun create(p0: Context!): RenderScript!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:24:16 'var messageHandler: RenderScript.RSMessageHandler!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:24:33 'constructor(): RenderScript.RSMessageHandler' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:25:21 'class Allocation : BaseObj' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:25:32 'static fun createFromBitmap(p0: RenderScript!, p1: Bitmap!, p2: Allocation.MipmapControl!, p3: Int): Allocation!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:26:29 'class Allocation : BaseObj' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:26:40 'enum class MipmapControl : Enum<Allocation.MipmapControl!>' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:27:17 'class Allocation : BaseObj' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:27:28 'static field USAGE_SCRIPT: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:29:22 'class Allocation : BaseObj' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:29:33 'static fun createTyped(p0: RenderScript!, p1: Type!): Allocation!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:29:55 'val type: Type!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:30:20 'class ScriptIntrinsicBlur : ScriptIntrinsic' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:30:40 'static fun create(p0: RenderScript!, p1: Element!): ScriptIntrinsicBlur!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:30:51 'class Element : BaseObj' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:30:59 'static fun U8_4(p0: RenderScript!): Element!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:31:18 'fun setInput(p0: Allocation!): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:32:18 'fun setRadius(p0: Float): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:33:18 'fun forEach(p0: Allocation!): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:34:20 'fun copyTo(p0: Bitmap!): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:38:21 'class RenderScript : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:38:34 'static fun releaseAllContexts(): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:40:24 'fun destroy(): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:43:20 'fun destroy(): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:44:21 'fun destroy(): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/blur/RSBlur.kt:45:19 'fun destroy(): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/transformation/BlurTransformation.kt:9:8 'class RSRuntimeException : RuntimeException' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/glide/transformation/BlurTransformation.kt:37:21 'class RSRuntimeException : RuntimeException' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/log/LogUtil.kt:32:18 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/log/LogUtil.kt:32:33 'fun getMetrics(p0: DisplayMetrics!): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/AppManager.kt:59:23 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/AppManager.kt:59:38 'fun getMetrics(p0: DisplayMetrics!): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/AppManager.kt:241:42 'field versionCode: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/AppManager.kt:250:82 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/AppManager.kt:252:17 'fun getRealMetrics(p0: DisplayMetrics!): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/FileManager.kt:223:24 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/FileManager.kt:302:28 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/FileManager.kt:302:51 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/FileManager.kt:307:28 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/FileManager.kt:307:51 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/FileManager.kt:312:28 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/FileManager.kt:312:51 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/FileManager.kt:315:25 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/manager/FileManager.kt:315:48 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/offlinepush/push/thirdpush/OfflineMessageDispatcher.kt:64:29 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/toast/TipsToast.kt:106:24 'var view: View?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:118:27 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:118:59 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:150:32 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:150:59 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:196:32 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:196:59 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:215:19 'fun divide(p0: BigDecimal!, p1: Int, p2: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:215:48 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:233:19 'fun divide(p0: BigDecimal!, p1: Int, p2: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:233:48 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:248:18 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:248:45 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:265:18 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:265:45 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:285:33 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:285:60 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:410:18 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/BigDecimasUtils.kt:410:45 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:37:39 Java type mismatch: inferred type is 'kotlin.Array<(out) kotlin.String!>?', but 'kotlin.Array<kotlin.String>' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:112:33 Java type mismatch: inferred type is 'kotlin.String?', but 'kotlin.String' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:127:9 Condition is always 'false'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:142:28 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'kotlin.Array<(out) java.io.File!>?'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:180:29 Java type mismatch: inferred type is 'kotlin.String?', but 'kotlin.String' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:182:42 Java type mismatch: inferred type is 'kotlin.Array<(out) java.io.File!>?', but 'kotlin.Array<java.io.File>' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:191:25 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'kotlin.Array<(out) java.io.File!>?'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:191:25 Identity equality for arguments of types 'kotlin.Int' and 'kotlin.Int' is deprecated.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:217:24 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:217:47 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:223:24 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:223:47 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:229:24 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:229:47 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:233:20 'fun setScale(p0: Int, p1: Int): BigDecimal!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/CleanDataUtils.kt:233:43 'static field ROUND_HALF_UP: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ClipboardUtils.kt:12:13 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/DeviceInfoUtils.kt:99:21 'val connectionInfo: WifiInfo!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/DeviceInfoUtils.kt:100:37 'val connectionInfo: WifiInfo!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/DeviceInfoUtils.kt:102:21 'val connectionInfo: WifiInfo!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/DeviceInfoUtils.kt:103:31 'val connectionInfo: WifiInfo!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/DeviceInfoUtils.kt:115:35 'val connectionInfo: WifiInfo!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/FacebookHelper.kt:49:21 'fun sdkInitialize(applicationContext: Context): Unit' is deprecated. sdkInitialize is called automatically on app start. Use FacebookSdk.fullyInitialize() instead.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/FileUtils.kt:88:9 Condition is always 'false'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ImageUtils.kt:347:32 'static field ACTION_MEDIA_SCANNER_SCAN_FILE: String' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ImageUtils.kt:400:30 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ImageUtils.kt:419:30 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ImageUtils.kt:492:30 Condition is always 'false'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ImageUtils.kt:578:30 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ImageUtils.kt:618:30 Condition is always 'false'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ImageUtils.kt:723:30 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ImageUtils.kt:797:30 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/IpUtils.kt:67:64 'val isConnected: Boolean' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/IpUtils.kt:144:55 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'kotlin.String?'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NetworkUtil.kt:27:16 'val activeNetworkInfo: NetworkInfo?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NetworkUtil.kt:27:35 'val isConnected: Boolean' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NetworkUtil.kt:48:25 'val networkType: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NetworkUtil.kt:54:30 'static field NETWORK_TYPE_IDEN: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NetworkUtil.kt:109:16 'val activeNetworkInfo: NetworkInfo?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NetworkUtil.kt:109:35 'val isConnected: Boolean' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NetworkUtil.kt:155:55 'fun getActiveNetworkInfo(): NetworkInfo?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NetworkUtil.kt:156:56 'fun isConnected(): Boolean' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NetworkUtil.kt:157:37 'fun getType(): Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NetworkUtil.kt:157:70 'static field TYPE_WIFI: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NetworkUtil.kt:168:36 'fun getConnectionInfo(): WifiInfo!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NetworkUtil.kt:169:34 'fun getIpAddress(): Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NpTimesUtils.kt:196:20 Java type mismatch: inferred type is 'java.util.Date?', but 'java.util.Date' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NpTimesUtils.kt:196:30 Java type mismatch: inferred type is 'kotlin.String?', but 'kotlin.String' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NpTimesUtils.kt:314:13 Java type mismatch: inferred type is 'kotlin.String?', but 'kotlin.String' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NpTimesUtils.kt:506:20 Java type mismatch: inferred type is 'java.util.Date?', but 'java.util.Date' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NpTimesUtils.kt:506:29 Java type mismatch: inferred type is 'kotlin.String?', but 'kotlin.String' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NpTimesUtils.kt:515:33 Java type mismatch: inferred type is 'kotlin.String?', but 'kotlin.String' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NpTimesUtils.kt:557:43 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'java.text.SimpleDateFormat?'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NpTimesUtils.kt:558:44 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'java.text.SimpleDateFormat?'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NpTimesUtils.kt:628:13 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'java.text.SimpleDateFormat?'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NpTimesUtils.kt:628:38 Java type mismatch: inferred type is 'kotlin.String?', but 'kotlin.String' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/NpTimesUtils.kt:658:26 Java type mismatch: inferred type is 'java.util.Date?', but 'java.util.Date' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/SpUtils.kt:96:13 Expected performance impact from inlining is insignificant. Inlining works best for functions with parameters of function types.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarSettingHelper.kt:47:61 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarSettingHelper.kt:55:68 'fun getColor(p0: Int): Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarSettingHelper.kt:75:21 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarSettingHelper.kt:94:36 'static field SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarSettingHelper.kt:95:33 'static field SYSTEM_UI_FLAG_LAYOUT_STABLE: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarSettingHelper.kt:96:27 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarSettingHelper.kt:98:24 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarSettingHelper.kt:115:64 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:108:44 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:109:60 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:114:37 'static field SYSTEM_UI_FLAG_LIGHT_STATUS_BAR: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:118:38 'static field SYSTEM_UI_FLAG_LIGHT_STATUS_BAR: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:120:34 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:124:66 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:126:28 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:191:30 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:192:36 'static field SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:192:93 'static field SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:192:134 'static field SYSTEM_UI_FLAG_VISIBLE: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:207:40 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:210:33 'static field SYSTEM_UI_FLAG_LIGHT_STATUS_BAR: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:212:34 'static field SYSTEM_UI_FLAG_LIGHT_STATUS_BAR: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:221:30 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:340:20 'static fun setFitsSystemWindows(p0: View!, p1: Boolean): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:396:44 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:397:55 'static field FLAG_TRANSLUCENT_NAVIGATION: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:399:30 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:400:22 'static field SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:400:63 'static field SYSTEM_UI_FLAG_LAYOUT_STABLE: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:402:20 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:404:65 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:443:36 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:450:58 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:451:20 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:459:36 'static field SYSTEM_UI_FLAG_LIGHT_STATUS_BAR: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:463:37 'static field SYSTEM_UI_FLAG_LIGHT_STATUS_BAR: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:471:36 'static field SYSTEM_UI_FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:471:70 'static field SYSTEM_UI_FLAG_LAYOUT_STABLE: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/StatusBarUtil.kt:474:19 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/TimeConstants.kt:17:5 This annotation is deprecated in Kotlin. Use '@kotlin.annotation.Retention' instead.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ViewUtils.kt:29:35 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ViewUtils.kt:44:35 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ViewUtils.kt:127:59 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ViewUtils.kt:129:21 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ViewUtils.kt:130:43 'static field SYSTEM_UI_FLAG_LAYOUT_STABLE: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ViewUtils.kt:130:80 'static field SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ViewUtils.kt:132:65 'static field SYSTEM_UI_FLAG_LIGHT_STATUS_BAR: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ViewUtils.kt:134:32 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ViewUtils.kt:138:44 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/ViewUtils.kt:139:44 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/utils/trans/NiuTransHelper.kt:228:45 Java type mismatch: inferred type is 'kotlin.Nothing?', but 'kotlin.String' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/weights/NormalListPopView.kt:78:58 Unchecked cast of 'kotlin.Any?' to 'T'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/weights/autoScrollLayout/TextSwitcherView.kt:115:63 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/weights/flowlayout/TagAdapter.kt:43:9 'fun setSelectedList(set: Set<Int>?): Unit' is deprecated.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/weights/flowlayout/TagAdapter.kt:48:9 'val preCheckedList: HashSet<Int>' is deprecated.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/weights/flowlayout/TagAdapter.kt:50:13 'val preCheckedList: HashSet<Int>' is deprecated.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/weights/itemDecoration/GridItemDecoration.kt:28:77 'val viewAdapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/weights/itemDecoration/MyDividerItemDecoration.kt:22:38 'static fun getTranslationX(p0: View!): Float' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/weights/itemDecoration/MyDividerItemDecoration.kt:23:38 'static fun getTranslationY(p0: View!): Float' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/weights/qcloud_file/TecentQCloudUtils.kt:42:13 'constructor(p0: String!, p1: String!, p2: Long): ShortTimeCredentialProvider' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/weights/qcloud_file/TecentQCloudUtils.kt:63:13 'constructor(p0: String!, p1: String!, p2: Long): ShortTimeCredentialProvider' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/common/weights/tagflowlayout/TagFlowLayout.kt:120:18 Unchecked cast of 'com.hcgj.chating.common.weights.tagflowlayout.TagFlowAdapter<*>?' to 'com.hcgj.chating.common.weights.tagflowlayout.TagFlowAdapter<kotlin.Any>?'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsBase/src/main/java/com/hcgj/chating/network/interceptor/RsaEncryptInterceptor.kt:40:39 'fun create(contentType: MediaType?, content: String): RequestBody' is deprecated. Moved to extension function. Put the 'content' argument first to fix Java.
+
+> Task :libsBase:compileDebugJavaWithJavac
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+注: 某些输入文件使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+
+> Task :libsBase:processDebugJavaRes
+> Task :libsBase:bundleLibCompileToJarDebug
+> Task :libsBase:bundleLibRuntimeToJarDebug
+> Task :libsBase:bundleLibRuntimeToDirDebug
+> Task :libsTask:dataBindingMergeDependencyArtifactsDebug
+> Task :libsTask:dataBindingGenBaseClassesDebug
+
+> Task :libsTask:kaptGenerateStubsDebugKotlin
+w: Support for language version 2.0+ in kapt is in Alpha and must be enabled explicitly. Falling back to 1.9.
+
+> Task :libsTask:kaptDebugKotlin
+注: ARouter::Compiler The user has configuration the module name, it was [libsTask]
+注: ARouter::Compiler >>> AutowiredProcessor init. <<<
+注: ARouter::Compiler The user has configuration the module name, it was [libsTask]
+注: ARouter::Compiler >>> InterceptorProcessor init. <<<
+注: ARouter::Compiler The user has configuration the module name, it was [libsTask]
+注: ARouter::Compiler >>> RouteProcessor init. <<<
+警告: 以下选项未被任何处理程序识别: '[kapt.kotlin.generated, AROUTER_MODULE_NAME]'
+
+> Task :libsTask:compileDebugKotlin
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsTask/src/main/java/com/hcgj/chating/stater/dispatcher/DelayInitDispatcher.kt:19:30 Java type mismatch: inferred type is 'com.hcgj.chating.stater.task.Task?', but 'com.hcgj.chating.stater.task.Task' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsTask/src/main/java/com/hcgj/chating/stater/task/DispatchRunnable.kt:5:8 'class TraceCompat : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsTask/src/main/java/com/hcgj/chating/stater/task/DispatchRunnable.kt:27:9 'class TraceCompat : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsTask/src/main/java/com/hcgj/chating/stater/task/DispatchRunnable.kt:53:9 'class TraceCompat : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsTask/src/main/java/com/hcgj/chating/stater/utils/StaterUtils.kt:26:39 'val activeNetworkInfo: NetworkInfo?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsTask/src/main/java/com/hcgj/chating/stater/utils/StaterUtils.kt:29:36 'val isAvailable: Boolean' is deprecated. Deprecated in Java.
+
+> Task :libsTask:compileDebugJavaWithJavac
+> Task :libsTask:bundleLibCompileToJarDebug
+> Task :libsTask:bundleLibRuntimeToJarDebug
+> Task :libsTask:processDebugJavaRes
+> Task :libsTask:bundleLibRuntimeToDirDebug
+> Task :libsIdentification:dataBindingMergeDependencyArtifactsDebug
+> Task :libsIdentification:dataBindingGenBaseClassesDebug
+
+> Task :libsIdentification:kaptGenerateStubsDebugKotlin
+w: Support for language version 2.0+ in kapt is in Alpha and must be enabled explicitly. Falling back to 1.9.
+
+> Task :libsIdentification:kaptDebugKotlin
+注: ARouter::Compiler The user has configuration the module name, it was [libsIdentification]
+注: ARouter::Compiler >>> AutowiredProcessor init. <<<
+注: ARouter::Compiler The user has configuration the module name, it was [libsIdentification]
+注: ARouter::Compiler >>> InterceptorProcessor init. <<<
+注: ARouter::Compiler The user has configuration the module name, it was [libsIdentification]
+注: ARouter::Compiler >>> RouteProcessor init. <<<
+警告: 以下选项未被任何处理程序识别: '[kapt.kotlin.generated, AROUTER_MODULE_NAME]'
+
+> Task :libsIdentification:compileDebugKotlin
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsIdentification/src/main/java/com/hcgj/chating/face/base/AbsBaseActivity.kt:50:30 'fun setSystemUiVisibility(p0: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsIdentification/src/main/java/com/hcgj/chating/face/base/AbsBaseActivity.kt:51:23 'static field SYSTEM_UI_FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsIdentification/src/main/java/com/hcgj/chating/face/base/AbsBaseActivity.kt:52:33 'static field SYSTEM_UI_FLAG_HIDE_NAVIGATION: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsIdentification/src/main/java/com/hcgj/chating/face/base/AbsBaseActivity.kt:53:33 'static field SYSTEM_UI_FLAG_IMMERSIVE_STICKY: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsIdentification/src/main/java/com/hcgj/chating/face/base/AbsBaseActivity.kt:54:33 'static field SYSTEM_UI_FLAG_LAYOUT_STABLE: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsIdentification/src/main/java/com/hcgj/chating/face/base/AbsBaseActivity.kt:55:33 'static field SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/libsIdentification/src/main/java/com/hcgj/chating/face/base/AbsBaseActivity.kt:56:33 'static field SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION: Int' is deprecated. Deprecated in Java.
+
+> Task :libsIdentification:compileDebugJavaWithJavac
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+
+> Task :libsIdentification:bundleLibCompileToJarDebug
+> Task :libsIdentification:bundleLibRuntimeToJarDebug
+> Task :libsIdentification:processDebugJavaRes
+> Task :libsIdentification:bundleLibRuntimeToDirDebug
+> Task :mod_main:dataBindingMergeDependencyArtifactsDebug
+> Task :mod_main:dataBindingGenBaseClassesDebug
+
+> Task :mod_main:kaptGenerateStubsDebugKotlin
+w: Support for language version 2.0+ in kapt is in Alpha and must be enabled explicitly. Falling back to 1.9.
+
+> Task :mod_main:kaptDebugKotlin
+[WARN] Issue detected with com.alibaba.android.arouter.compiler.processor.AutowiredProcessor. Expected 1 originating source file when generating E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\generated\source\kapt\debug\com\hcgj\chating\main\provider\SearchServiceProvider$$ARouter$$Autowired.java, but detected 0: [].
+[WARN] Issue detected with com.alibaba.android.arouter.compiler.processor.RouteProcessor. Expected 1 originating source file when generating E:\worksPro\AndroidPro\NithtPair\NightPair\mod_main\build\generated\source\kapt\debug\com\alibaba\android\arouter\routes\ARouter$$Group$$mine.java, but detected 0: [].
+注: ARouter::Compiler The user has configuration the module name, it was [mod_main]
+注: ARouter::Compiler >>> AutowiredProcessor init. <<<
+注: ARouter::Compiler >>> Found autowired field, start... <<<
+注: ARouter::Compiler categories finished.
+注: ARouter::Compiler >>> Start process 1 field in SearchServiceProvider ... <<<
+注: ARouter::Compiler >>> SearchServiceProvider has been processed, SearchServiceProvider$$ARouter$$Autowired has been generated. <<<
+注: ARouter::Compiler >>> Start process 1 field in LoginServiceProvider ... <<<
+注: ARouter::Compiler >>> LoginServiceProvider has been processed, LoginServiceProvider$$ARouter$$Autowired has been generated. <<<
+注: ARouter::Compiler >>> Start process 1 field in UserServiceProvider ... <<<
+注: ARouter::Compiler >>> UserServiceProvider has been processed, UserServiceProvider$$ARouter$$Autowired has been generated. <<<
+注: ARouter::Compiler >>> Autowired processor stop. <<<
+注: ARouter::Compiler The user has configuration the module name, it was [mod_main]
+注: ARouter::Compiler >>> InterceptorProcessor init. <<<
+注: ARouter::Compiler The user has configuration the module name, it was [mod_main]
+注: ARouter::Compiler >>> RouteProcessor init. <<<
+注: ARouter::Compiler >>> Found routes, start... <<<
+注: ARouter::Compiler >>> Found routes, size is 16 <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.common.WebViewActivity <<<
+注: ARouter::Compiler >>> Start categories, group = common, path = /common/WebViewActivity <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.common.WebViewDealActivity <<<
+注: ARouter::Compiler >>> Start categories, group = common, path = /common/WebViewDealActivity <<<
+注: ARouter::Compiler >>> Found provider route: com.hcgj.chating.main.service.LoginService <<<
+注: ARouter::Compiler >>> Start categories, group = login, path = /login/service/login <<<
+注: ARouter::Compiler >>> Found provider route: com.hcgj.chating.main.service.UserService <<<
+注: ARouter::Compiler >>> Start categories, group = user, path = /user/service/user <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.ui.common.act.call.AV_CalledActivity <<<
+注: ARouter::Compiler >>> Start categories, group = trtc, path = /trtc/CallActivity <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.ui.common.act.call.AV_MatchingCallDialogActivity <<<
+注: ARouter::Compiler >>> Start categories, group = trtc, path = /trtc/MatchCallActivity <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.ui.common.act.call.AV_VideoActivity <<<
+注: ARouter::Compiler >>> Start categories, group = trtc, path = /trtc/AV_VideoActivity <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.ui.common.act.call.AV_VoiceShowActivity <<<
+注: ARouter::Compiler >>> Start categories, group = trtc, path = /trtc/RTCAudioActivity <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.ui.common.act.call.AV_WomanMatchLootActivity <<<
+注: ARouter::Compiler >>> Start categories, group = trtc, path = /trtc/TrtcWomanMatchLootActivity <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.ui.common.act.call.MyFlashVideoActivity <<<
+注: ARouter::Compiler >>> Start categories, group = mine, path = /mine/MyFlashVideoActivity <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.ui.common.act.video_show.NpVideoRecordActivity <<<
+注: ARouter::Compiler >>> Start categories, group = common, path = /common/TCVideoRecordActivity <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.ui.common.act.VipShopBottomActivity <<<
+注: ARouter::Compiler >>> Start categories, group = vip, path = /vip/VipShopBottomActivity <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.ui.login.login.CheckGenderActivity <<<
+注: ARouter::Compiler >>> Start categories, group = login, path = /login/activity/checkGender <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.ui.login.login.LoginActivity <<<
+注: ARouter::Compiler >>> Start categories, group = login, path = /login/activity/login <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.ui.MainActivity <<<
+注: ARouter::Compiler >>> Start categories, group = main, path = /main/activity/home <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.main.ui.user.mind.act.MindDetailInfoActivity <<<
+注: ARouter::Compiler >>> Start categories, group = main, path = /main/activity/MindDetailInfoActivity <<<
+注: ARouter::Compiler >>> Generated group: mine<<<
+注: ARouter::Compiler >>> Generated group: common<<<
+注: ARouter::Compiler >>> Generated group: main<<<
+注: ARouter::Compiler >>> Generated group: trtc<<<
+注: ARouter::Compiler >>> Generated group: login<<<
+注: ARouter::Compiler >>> Generated group: vip<<<
+注: ARouter::Compiler >>> Generated group: user<<<
+注: ARouter::Compiler >>> Generated provider map, name is ARouter$$Providers$$mod_main <<<
+注: ARouter::Compiler >>> Generated root, name is ARouter$$Root$$mod_main <<<
+
+> Task :app:dataBindingMergeDependencyArtifactsDebug
+> Task :app:dataBindingGenBaseClassesDebug
+
+> Task :mod_main:compileDebugKotlin
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/common/webclient/RequestUtils.kt:120:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/common/webclient/RequestUtils.kt:147:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/common/webclient/RequestUtils.kt:173:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/common/webclient/RequestUtils.kt:201:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/common/webclient/RequestUtils.kt:240:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/common/webclient/RequestUtils.kt:314:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/di/KoinModules.kt:15:9 'fun <reified T : ViewModel> Module.viewModel(qualifier: Qualifier? = ..., noinline definition: Scope.(ParametersHolder) -> T): KoinDefinition<T>' is deprecated. Moved ViewModel DSL package. Remove old imports and use org.koin.core.module.dsl.*.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/di/KoinModules.kt:16:9 'fun <reified T : ViewModel> Module.viewModel(qualifier: Qualifier? = ..., noinline definition: Scope.(ParametersHolder) -> T): KoinDefinition<T>' is deprecated. Moved ViewModel DSL package. Remove old imports and use org.koin.core.module.dsl.*.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/di/KoinModules.kt:17:9 'fun <reified T : ViewModel> Module.viewModel(qualifier: Qualifier? = ..., noinline definition: Scope.(ParametersHolder) -> T): KoinDefinition<T>' is deprecated. Moved ViewModel DSL package. Remove old imports and use org.koin.core.module.dsl.*.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/di/KoinModules.kt:18:9 'fun <reified T : ViewModel> Module.viewModel(qualifier: Qualifier? = ..., noinline definition: Scope.(ParametersHolder) -> T): KoinDefinition<T>' is deprecated. Moved ViewModel DSL package. Remove old imports and use org.koin.core.module.dsl.*.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/di/KoinModules.kt:19:9 'fun <reified T : ViewModel> Module.viewModel(qualifier: Qualifier? = ..., noinline definition: Scope.(ParametersHolder) -> T): KoinDefinition<T>' is deprecated. Moved ViewModel DSL package. Remove old imports and use org.koin.core.module.dsl.*.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/navigator/SumFragmentNavigator.kt:86:20 'fun instantiateFragment(p0: Context, p1: FragmentManager, p2: String, p3: Bundle?): Fragment' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/navigator/SumFragmentNavigator.kt:105:38 Unchecked cast of 'kotlin.Any!' to 'java.util.ArrayDeque<kotlin.Int>'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/navigator/SumFragmentNavigator.kt:125:60 Java type mismatch: inferred type is 'kotlin.Int?', but 'kotlin.Int' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/network/model/VideoListResult.kt:13:9 Property would not be serialized into a 'Parcel'. Add '@IgnoredOnParcel' annotation to remove the warning.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/network/model/VideoListResult.kt:14:9 Property would not be serialized into a 'Parcel'. Add '@IgnoredOnParcel' annotation to remove the warning.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/service/UserService.kt:66:48 Unchecked cast of 'androidx.lifecycle.LiveData<com.hcgj.chating.main.network.model.UserHomeBean?>' to 'androidx.lifecycle.LiveData<kotlin.Any>'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/service/UserService.kt:67:53 Unchecked cast of 'androidx.lifecycle.LiveData<com.hcgj.chating.main.network.model.CounselorHomeInfo?>' to 'androidx.lifecycle.LiveData<kotlin.Any>'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/service/UserService.kt:68:51 Unchecked cast of 'androidx.lifecycle.LiveData<com.hcgj.chating.main.network.model.UserHomeBean?>' to 'androidx.lifecycle.LiveData<kotlin.Any>'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/MainActivity.kt:511:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/MainActivity.kt:1409:33 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/MainActivity.kt:2427:27 'fun onRecvMessageRevoked(p0: String!): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/MainActivity.kt:2695:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/FeedbackActivity.kt:155:21 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/NoticationJumpActivity.kt:67:13 'fun overridePendingTransition(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/PerksCardActivity.kt:121:25 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/ReportActivity.kt:106:25 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_CalledActivity.kt:293:42 'fun getSerializable(p0: String?): Serializable?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_CalledActivity.kt:1152:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_CalledActivity.kt:1153:15 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_MatchingCallDialogActivity.kt:277:42 'fun getSerializable(p0: String?): Serializable?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_MatchingCallDialogActivity.kt:955:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_MatchingCallDialogActivity.kt:956:15 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VideoActivity.kt:583:41 'fun getSerializable(p0: String?): Serializable?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VideoActivity.kt:605:41 'fun getSerializable(p0: String?): Serializable?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VideoActivity.kt:1503:21 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VideoActivity.kt:1636:29 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VideoActivity.kt:1737:21 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VideoActivity.kt:2284:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VideoActivity.kt:2286:19 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VoiceShowActivity.kt:296:9 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VoiceShowActivity.kt:373:37 'fun getSerializable(p0: String?): Serializable?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VoiceShowActivity.kt:376:37 'fun getSerializable(p0: String?): Serializable?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VoiceShowActivity.kt:439:41 'fun getSerializable(p0: String?): Serializable?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VoiceShowActivity.kt:452:41 'fun getSerializable(p0: String?): Serializable?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VoiceShowActivity.kt:729:21 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VoiceShowActivity.kt:790:29 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VoiceShowActivity.kt:990:45 'fun deduckFee(data: DeduckfeeRequest, isShowLoading: Boolean = ..., np_c9m: String = ..., np_d1p: Boolean = ...): LiveData<DuckFeeResult?>' is deprecated. 启用后端扣费逻辑，此接口暂时不可用.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VoiceShowActivity.kt:1019:41 'fun checkDeduckfee(data: CallHeartBeatParams, isShowLoading: Boolean = ..., np_m6s: Int = ..., np_r8w: String = ...): LiveData<Any?>' is deprecated. 启用后端扣费逻辑，此接口暂时不可用.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VoiceShowActivity.kt:1027:21 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VoiceShowActivity.kt:1044:49 'fun deduckFee(data: DeduckfeeRequest, isShowLoading: Boolean = ..., np_c9m: String = ..., np_d1p: Boolean = ...): LiveData<DuckFeeResult?>' is deprecated. 启用后端扣费逻辑，此接口暂时不可用.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VoiceShowActivity.kt:1254:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_VoiceShowActivity.kt:1256:15 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/AV_WomanMatchLootActivity.kt:101:38 'fun getSerializableExtra(p0: String!): Serializable?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/MyFlashVideoActivity.kt:24:9 'fun overridePendingTransition(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/MyFlashVideoActivity.kt:35:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/MyFlashVideoActivity.kt:36:15 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/call/MyFlashVideoActivity.kt:39:9 'fun overridePendingTransition(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/video_show/NpVideoRecordActivity.kt:7:8 'class Camera : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/video_show/NpVideoRecordActivity.kt:68:17 'class Camera : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/video_show/NpVideoRecordActivity.kt:494:17 'fun release(): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/video_show/NpVideoRecordActivity.kt:497:18 'class Camera : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/video_show/NpVideoRecordActivity.kt:497:25 'static fun open(p0: Int): Camera!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/video_show/NpVideoRecordActivity.kt:513:17 'fun release(): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/video_show/NpVideoRecordActivity.kt:517:18 'class Camera : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/video_show/NpVideoRecordActivity.kt:517:25 'static fun open(p0: Int): Camera!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/video_show/NpVideoRecordActivity.kt:548:21 'fun release(): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/act/video_show/NpVideoRecordActivity.kt:607:13 Condition is always 'false'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/adapter/ConversationListsAdapter.kt:138:49 'static fun fromHtml(p0: String!): Spanned!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/adapter/ConversationListsAdapter.kt:331:53 'static fun fromHtml(p0: String!): Spanned!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/adapter/ConversationListsAdapter.kt:333:53 'static fun fromHtml(p0: String!): Spanned!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/adapter/DialogWithdrawStyleAdapter.kt:31:45 'val adapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/adapter/DiscoverVideoAdapter.kt:162:87 'val adapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/adapter/DiscoverVideoAdapter.kt:244:17 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/adapter/HotUsersManAdapter.kt:138:17 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/adapter/HotUsersWomanAdapter.kt:236:21 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/adapter/HotUsersWomanMulitAdapter.kt:361:21 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/common/adapter/PriceSetDialogAdapter.kt:32:45 'val adapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/login/login/CheckGenderActivity.kt:105:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/login/login/CheckGenderActivity.kt:106:15 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/login/login/LoginActivity.kt:313:43 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/home/act/VideoShowDetailsActivity.kt:151:37 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/home/act/VideoShowDetailsActivity.kt:245:20 'fun getSerializableExtra(p0: String!): Serializable?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/match/act/MatchingActivity.kt:73:9 'fun overridePendingTransition(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/match/act/MatchingActivity.kt:301:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/match/act/MatchingActivity.kt:303:19 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/match/act/MatchingActivity.kt:304:13 'fun overridePendingTransition(p0: Int, p1: Int): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mind/act/PublicDynamicActivity.kt:240:21 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mind/act/PublicDynamicActivity.kt:252:21 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mind/act/PublicDynamicActivity.kt:277:25 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/EditProfileActivity.kt:446:17 'fun startActivityForResult(intent: Intent, requestCode: Int): Unit' is deprecated. This method has been deprecated in favor of using the Activity Result API
+      which brings increased type safety via an {@link ActivityResultContract} and the prebuilt
+      contracts for common intents available in
+      {@link androidx.activity.result.contract.ActivityResultContracts}, provides hooks for
+      testing, and allow receiving results in separate, testable classes independent from your
+      activity. Use
+      {@link #registerForActivityResult(ActivityResultContract, ActivityResultCallback)}
+      passing in a {@link StartActivityForResult} object for the {@link ActivityResultContract}.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/GreetingTemplateActivity.kt:179:13 Condition is always 'false'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/GreetingTemplateActivity.kt:499:35 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/GreetingTemplateActivity.kt:622:18 This declaration overrides a deprecated member but is not marked as deprecated itself. Please add the '@Deprecated' annotation or suppress the diagnostic.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/GreetingTemplateActivity.kt:629:31 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/GreetingTemplateActivity.kt:634:23 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/setting/AboutUsActivity.kt:61:20 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/setting/AboutUsActivity.kt:64:26 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/setting/AboutUsActivity.kt:65:30 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/setting/AboutUsActivity.kt:65:58 'static field SYSTEM_UI_FLAG_LIGHT_STATUS_BAR: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/setting/AboutUsActivity.kt:66:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/setting/AccountSecurityActivity.kt:98:20 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/setting/AccountSecurityActivity.kt:100:26 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/setting/AccountSecurityActivity.kt:101:30 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/setting/AccountSecurityActivity.kt:101:58 'static field SYSTEM_UI_FLAG_LIGHT_STATUS_BAR: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/setting/AccountSecurityActivity.kt:102:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/mineFg/act/setting/SelectLanguageActivity.kt:68:33 There is more than one label with such a name in this scope.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/msgFg/act/NPChatShowActivity.kt:572:68 There is more than one label with such a name in this scope.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/ui/user/msgFg/act/NPChatShowActivity.kt:1494:17 'fun onBackPressed(): Unit' is deprecated. This method has been deprecated in favor of using the
+      {@link OnBackPressedDispatcher} via {@link #getOnBackPressedDispatcher()}.
+      The OnBackPressedDispatcher controls how back button events are dispatched
+      to one or more {@link OnBackPressedCallback} objects.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/NpAppUtils.kt:884:32 'static field GET_SIGNATURES: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/NpAppUtils.kt:886:29 'field signatures: Array<(out) Signature!>?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/NpAppUtils.kt:889:39 Java type mismatch: inferred type is 'kotlin.ByteArray?', but 'kotlin.ByteArray' was expected.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/NpAppUtils.kt:921:13 'constructor(p0: CharSequence!, p1: TextPaint!, p2: Int, p3: Layout.Alignment!, p4: Float, p5: Float, p6: Boolean): StaticLayout' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/NpAppUtils.kt:1004:24 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'kotlin.String?'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/OaidHelper.kt:203:75 'static fun getIMEI(p0: Context!): String!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/PhotoPicksUtils.kt:336:17 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/PhotoPicksUtils.kt:444:29 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/PhotoPicksUtils.kt:450:29 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/login/GoogleHelper.kt:26:8 'class GoogleSignIn : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/login/GoogleHelper.kt:27:8 'class GoogleSignInOptions : AbstractSafeParcelable, Api.ApiOptions.Optional, ReflectedParcelable' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/login/GoogleHelper.kt:382:23 'class GoogleSignInOptions : AbstractSafeParcelable, Api.ApiOptions.Optional, ReflectedParcelable' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/login/GoogleHelper.kt:382:51 'class GoogleSignInOptions : AbstractSafeParcelable, Api.ApiOptions.Optional, ReflectedParcelable' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/login/GoogleHelper.kt:386:26 'class GoogleSignIn : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/login/GoogleHelper.kt:416:24 'class GoogleSignIn : Any' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/login/GoogleHelper.kt:664:26 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/login/GoogleHelper.kt:696:41 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/login/GoogleHelper.kt:702:49 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/login/GoogleHelper.kt:845:38 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/login/GoogleHelper.kt:846:36 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/login/GoogleHelper.kt:847:42 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/utils/login/GoogleHelper.kt:848:39 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/viewModel/ComViewModel.kt:159:59 Unchecked cast of 'kotlin.Any?' to 'kotlin.collections.MutableList<com.hcgj.chating.common.weights.qcloud_file.TXCloudRequestInfo>'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/viewModel/ComViewModel.kt:225:59 Unchecked cast of 'kotlin.Any?' to 'kotlin.collections.MutableList<com.hcgj.chating.common.weights.qcloud_file.TXCloudRequestInfo>'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/viewModel/ComViewModel.kt:916:13 Condition is always 'false'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/viewModel/ComViewModel.kt:950:13 Condition is always 'false'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/carouselRecyclerview/CarouselRecyclerview.kt:220:40 'fun <T : Parcelable!> getParcelable(p0: String?): T?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/carouselRecyclerview/CarouselRecyclerview.kt:221:48 'fun <T : Parcelable!> getParcelable(p0: String?): T?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/ChatMessageDialog.kt:87:59 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/ChatMessageDialog.kt:88:32 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/ChatMessageDialog.kt:88:59 'static field SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/ChatMessageDialog.kt:89:29 'static field SYSTEM_UI_FLAG_LAYOUT_STABLE: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/ChatMessageDialog.kt:91:21 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/ChatMessageDialog.kt:93:57 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/ChatMessageDialog.kt:103:58 'static field VIBRATOR_SERVICE: String' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/ChatMessageDialog.kt:104:26 'fun vibrate(p0: Long): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/ChatMessageDialog.kt:129:17 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/ChatMessageDialog.kt:147:47 'static fun fromHtml(p0: String!): Spanned!' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/EditInfoBottomDialog.kt:49:61 'static field SOFT_INPUT_ADJUST_RESIZE: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/GiftBottomEqualDialog.kt:378:25 Condition is always 'false'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/GiveGiftPlayDialog.kt:82:21 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/GiveGiftPlayDialog.kt:93:21 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/InviteGiftBottomDialog.kt:363:25 Condition is always 'false'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/LanguageFilterDialog.kt:67:77 There is more than one label with such a name in this scope.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/RuleShowDialog.kt:55:55 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/RuleShowDialog.kt:56:28 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/RuleShowDialog.kt:56:55 'static field SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/RuleShowDialog.kt:57:33 'static field SYSTEM_UI_FLAG_LAYOUT_STABLE: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/RuleShowDialog.kt:59:17 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/RuleShowDialog.kt:61:53 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/RuleShowDialog.kt:114:21 'fun setDatabaseEnabled(p0: Boolean): Unit' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/WomanCertificationDialog.kt:56:55 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/WomanCertificationDialog.kt:57:28 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/WomanCertificationDialog.kt:57:55 'static field SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/WomanCertificationDialog.kt:58:33 'static field SYSTEM_UI_FLAG_LAYOUT_STABLE: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/WomanCertificationDialog.kt:60:17 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/main/widget/dialog/WomanCertificationDialog.kt:62:53 'static field FLAG_TRANSLUCENT_STATUS: Int' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/tencent/demo/beauty/utils/BeautyUtils.kt:242:44 'fun getActiveNetworkInfo(): NetworkInfo?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/tencent/demo/beauty/utils/BeautyUtils.kt:243:55 'fun isConnectedOrConnecting(): Boolean' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/tencent/demo/beauty/utils/BeautyUtils.kt:249:13 Condition is always 'false'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/tencent/ohter/CallNotification.kt:174:26 'constructor(p0: Context!): Notification.Builder' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/tencent/ohter/CallNotification.kt:191:17 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/tencent/ohter/MessageNotification.kt:19:28 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/mod_main/src/main/java/com/hcgj/chating/tencent/qcloud/tim/uikit/component/photoview/PhotoViewActivity.kt:87:37 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+
+> Task :mod_main:compileDebugJavaWithJavac
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+注: 某些输入文件使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+
+> Task :mod_main:processDebugJavaRes
+> Task :mod_main:bundleLibCompileToJarDebug
+> Task :mod_main:bundleLibRuntimeToJarDebug
+
+> Task :app:kaptGenerateStubsDebugKotlin
+w: Support for language version 2.0+ in kapt is in Alpha and must be enabled explicitly. Falling back to 1.9.
+
+> Task :app:kaptDebugKotlin
+[WARN] Issue detected with com.alibaba.android.arouter.compiler.processor.RouteProcessor. Expected 1 originating source file when generating E:\worksPro\AndroidPro\NithtPair\NightPair\app\build\generated\source\kapt\debug\com\alibaba\android\arouter\routes\ARouter$$Group$$app.java, but detected 0: [].
+
+> Task :mod_main:bundleLibRuntimeToDirDebug
+
+> Task :app:kaptDebugKotlin
+注: ARouter::Compiler The user has configuration the module name, it was [app]
+注: ARouter::Compiler >>> AutowiredProcessor init. <<<
+注: ARouter::Compiler The user has configuration the module name, it was [app]
+注: ARouter::Compiler >>> InterceptorProcessor init. <<<
+注: ARouter::Compiler The user has configuration the module name, it was [app]
+注: ARouter::Compiler >>> RouteProcessor init. <<<
+注: ARouter::Compiler >>> Found routes, start... <<<
+注: ARouter::Compiler >>> Found routes, size is 1 <<<
+注: ARouter::Compiler >>> Found activity route: com.hcgj.chating.npapp.SplashActivity <<<
+注: ARouter::Compiler >>> Start categories, group = app, path = /app/activity/SplashActivity <<<
+注: ARouter::Compiler >>> Generated group: app<<<
+注: ARouter::Compiler >>> Generated provider map, name is ARouter$$Providers$$app <<<
+注: ARouter::Compiler >>> Generated root, name is ARouter$$Root$$app <<<
+
+> Task :app:compileDebugKotlin
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/app/src/main/java/com/hcgj/chating/npapp/CrashManager.kt:156:25 Override 'fun uncaughtException(thread: Thread?, throwable: Throwable): Unit' has incorrect nullability in its signature compared to the overridden declaration 'fun uncaughtException(p0: Thread, p1: Throwable): Unit'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/app/src/main/java/com/hcgj/chating/npapp/CrashManager.kt:413:38 'fun getSerializableExtra(p0: String!): Serializable?' is deprecated. Deprecated in Java.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/app/src/main/java/com/hcgj/chating/npapp/CrashManager.kt:416:36 Unchecked cast of 'java.lang.Class<*>' to 'java.lang.Class<out android.app.Activity?>'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/app/src/main/java/com/hcgj/chating/npapp/CrashManager.kt:621:13 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/app/src/main/java/com/hcgj/chating/npapp/CrashManager.kt:624:69 Unchecked cast of 'java.lang.Class<*>!' to 'java.lang.Class<out android.app.Activity?>'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/app/src/main/java/com/hcgj/chating/npapp/CrashManager.kt:649:78 Unchecked cast of 'java.lang.Class<*>!' to 'java.lang.Class<out android.app.Activity?>'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/app/src/main/java/com/hcgj/chating/npapp/CrashManager.kt:702:13 Condition is always 'true'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/app/src/main/java/com/hcgj/chating/npapp/CrashManager.kt:705:69 Unchecked cast of 'java.lang.Class<*>!' to 'java.lang.Class<out android.app.Activity?>'.
+w: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/app/src/main/java/com/hcgj/chating/npapp/task/StartTasks.kt:310:9 This is a delicate API and its use requires care. Make sure you fully read and understand documentation of the declaration that is marked as a delicate API.
+
+> Task :app:compileDebugJavaWithJavac
+E:\worksPro\AndroidPro\NithtPair\NightPair\app\build\generated\data_binding_base_class_source_out\debug\out\com\hcgj\chating\npapp\databinding\LytBuilderxjzdoiofragment340Binding.java:1390: 错误: 参数过多
+  private LytBuilderxjzdoiofragment340Binding(@NonNull ConstraintLayout rootView,
+          ^
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+1 个错误
+
+> Task :app:compileDebugJavaWithJavac FAILED
+> Task :app:mergeLibDexDebug
+[Incubating] Problems report is available at: file:///E:/worksPro/AndroidPro/NithtPair/NightPair/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+  注: 某些输入文件使用或覆盖了已过时的 API。
+  E:\worksPro\AndroidPro\NithtPair\NightPair\app\build\generated\data_binding_base_class_source_out\debug\out\com\hcgj\chating\npapp\databinding\LytBuilderxjzdoiofragment340Binding.java:1390: 错误: 参数过多
+    private LytBuilderxjzdoiofragment340Binding(@NonNull ConstraintLayout rootView,
+            ^
+  1 个错误
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.11.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 1m 36s
+192 actionable tasks: 192 executed
