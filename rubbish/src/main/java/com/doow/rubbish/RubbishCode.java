@@ -25,7 +25,7 @@ import java.util.Set;
  */
 public class RubbishCode {
     // ===== 可配置参数 =====
-    static String packageBase = "com.hcgj.chating.npapp";
+    static String packageBase = "com.kefawogjergjskafkakfeaf.minefortune";
 
     static int packageCount = 20;
     static int classCountPerPackage = 20; // 每个包下生成的总类数量（含各种组件混合）
@@ -722,6 +722,7 @@ public class RubbishCode {
     static void generateActivityTemplate3(StringBuilder code, String className, String layoutName,
                                           LayoutResult layoutResult, List<String> fields, boolean useXml) {
         String bundleParam3 = generateVarName();
+        String t3EntryMethod = generateMethodName();
         code.append("    @Override\n");
         code.append("    protected void onCreate(Bundle ").append(bundleParam3).append(") {\n");
         code.append("        super.onCreate(").append(bundleParam3).append(");\n");
@@ -740,9 +741,10 @@ public class RubbishCode {
             code.append("        });\n");
         }
         code.append("        ").append(poolName).append(".shutdown();\n");
+        code.append("        ").append(t3EntryMethod).append("();\n");
         code.append("    }\n");
 
-        generateMethodChain(code, className, fields, generateMethodName(), random.nextInt(5) + 2);
+        generateMethodChain(code, className, fields, t3EntryMethod, random.nextInt(5) + 2);
     }
 
     // 模板4：onCreate + 回调接口模式
@@ -760,6 +762,7 @@ public class RubbishCode {
         code.append("    }\n\n");
 
         String bundleParam4 = generateVarName();
+        String t4EntryMethod = generateMethodName();
         code.append("    @Override\n");
         code.append("    protected void onCreate(Bundle ").append(bundleParam4).append(") {\n");
         code.append("        super.onCreate(").append(bundleParam4).append(");\n");
@@ -778,9 +781,10 @@ public class RubbishCode {
         code.append("            @Override\n");
         code.append("            public int ").append(ifaceMethod2).append("(boolean b) { return b ? 1 : 0; }\n");
         code.append("        };\n");
+        code.append("        ").append(t4EntryMethod).append("();\n");
         code.append("    }\n");
 
-        generateMethodChain(code, className, fields, generateMethodName(), random.nextInt(4) + 1);
+        generateMethodChain(code, className, fields, t4EntryMethod, random.nextInt(4) + 1);
     }
 
     static String generateProgrammaticLayout(String className) {
