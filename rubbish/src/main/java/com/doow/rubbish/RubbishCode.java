@@ -12,7 +12,7 @@ import java.util.Random;
 
 //使用方法：选中这个文件，右键编译，编译好后通过project方式打开就可以找到生成的代码，不是通过android目录结构
 public class RubbishCode {
-    static String packageBase = "com.hcgj.chating.npapp";  //生成java类根包名
+    static String packageBase = "com.leif.demo.npapp";  //生成java类根包名
 
     static int packageCount = 25; //生成包数量 30
     static int activityCountPerPackage = 25;  //每个包下生成Activity类数量  30
@@ -113,7 +113,7 @@ public class RubbishCode {
     static void generateActivity(String packageName, String activityPreName, String subpackageName) throws IOException {
         String className = String.valueOf(abc[random.nextInt(abc.length)]).toUpperCase() + activityPreName + "Activity";
         String layoutName = "layout_" + activityPreName;
-        List<String> textIds = generateLayout(layoutName);  //生成layout
+        List<String[]> textIds = generateLayout(layoutName);  //生成layout，每个元素为 {id, 控件类型}
 
         String stringsxml = generateName().toLowerCase(); //生成strings字符串
         stringList.add(stringsxml);
@@ -142,6 +142,7 @@ public class RubbishCode {
                 + "import java.util.concurrent.ScheduledExecutorService;\n"
                 + "import java.util.concurrent.TimeUnit;\n";
         content = content + "import android.widget." + widget + ";\n";
+        content = content + "import android.widget.AdapterView;\n";
         content = content + "import android.view.View;\n"
                 + "import android.widget.TextView;\n"
                 + "import java.lang.System;\n"
@@ -157,11 +158,19 @@ public class RubbishCode {
         for (int i = 0; i < textIds.size(); i++) {
             String name = generateName();
             String nextActivityName = String.valueOf(abc[random.nextInt(abc.length)]).toUpperCase() + generateName() + "Activity";
+            String viewId = textIds.get(i)[0];
+            String viewType = textIds.get(i)[1];
 
-            content = content + "     final View " + name + " = findViewById(R.id." + textIds.get(i) + ");\n"
-                    + "     " + name + ".setOnClickListener(new View.OnClickListener() {\n"
-                    + "         @Override\n"
-                    + "         public void onClick(View v) {\n";
+            content = content + "     final View " + name + " = findViewById(R.id." + viewId + ");\n";
+            if (isAdapterView(viewType)) {
+                content = content + "     ((AdapterView<?>) " + name + ").setOnItemClickListener(new AdapterView.OnItemClickListener() {\n"
+                        + "         @Override\n"
+                        + "         public void onItemClick(AdapterView<?> parent, View view, int position, long id) {\n";
+            } else {
+                content = content + "     " + name + ".setOnClickListener(new View.OnClickListener() {\n"
+                        + "         @Override\n"
+                        + "         public void onClick(View v) {\n";
+            }
 
             // 随机生成2-10个操作
             int operationCount = random.nextInt(9) + 2;
@@ -410,8 +419,8 @@ public class RubbishCode {
      * 生成layout
      */
 
-    static List<String> generateLayout(String layoutName) throws IOException {
-        List<String> textids = new ArrayList<>();
+    static List<String[]> generateLayout(String layoutName) throws IOException {
+        List<String[]> textids = new ArrayList<>();
         String drawableName = generateName().toLowerCase();
         generateDrawable(drawableName);
 
@@ -421,8 +430,8 @@ public class RubbishCode {
 
         for (int i = 0; i < t; i++) {
             String id = generateName();
-            textids.add(id);
             String widget = views[random.nextInt(views.length)];
+            textids.add(new String[]{id, widget});
             content = content + "   <" + widget + "\n" + "        android:id=\"@+id/" + id + "\"\n" + "        " +
                     "android:layout_width=\"" + random.nextInt(1000) + "dp\"\n" + "        android:layout_height=\"" + random.nextInt(1000) + "dp\"\n" + "        android:text=\"" + generateName() + "\" \n" + "        android:src=\"@drawable/" + drawableName + "\" \n";
             if (widget.equals("LinearLayout")) {
@@ -473,6 +482,12 @@ public class RubbishCode {
         }
         writeStringToFile(manifestFile, sb.toString());
 
+    }
+
+
+    //判断控件是否为 AdapterView（这些控件不能调用 setOnClickListener）
+    static boolean isAdapterView(String widget) {
+        return widget.equals("Spinner") || widget.equals("ListView") || widget.equals("GridView");
     }
 
 
