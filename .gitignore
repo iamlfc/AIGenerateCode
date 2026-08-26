@@ -1,5 +1,6 @@
 *.iml
 .gradle
+.gradle/
 /local.properties
 /.idea/caches
 /.idea/libraries
@@ -7,10 +8,15 @@
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
-.idea/*
+.idea/
+.trae/
 .DS_Store
 /build
+/build_trae
+.trae-build
 /captures
 .externalNativeBuild
 .cxx
 local.properties
+app/release/app-release.aab
+/aiHleper/NightPair
